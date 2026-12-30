@@ -1,0 +1,14 @@
+{
+  "native": {
+    "n": 141,
+    "accuracy": 0.227,
+    "avg_sec": 0.2,
+    "parse_failures": 0
+  },
+  "rag_cross": {
+    "n": 141,
+    "accuracy": 0.298,
+    "avg_sec": 0.75,
+    "parse_failures": 0
+  }
+}

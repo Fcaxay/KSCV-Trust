@@ -1,0 +1,17 @@
+{
+  "native": {
+    "n": 135,
+    "accuracy": 0.222,
+    "avg_sec": 0.17
+  },
+  "rag_cross": {
+    "n": 135,
+    "accuracy": 0.326,
+    "avg_sec": 0.58
+  },
+  "rag_mono": {
+    "n": 135,
+    "accuracy": 0.289,
+    "avg_sec": 0.92
+  }
+}

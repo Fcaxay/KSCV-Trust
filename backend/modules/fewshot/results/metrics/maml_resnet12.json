@@ -1,0 +1,10 @@
+{
+  "method": "MAML (ResNet12 FOMAML)",
+  "backbone": "ResNet12",
+  "n_way": 5,
+  "k_shot": 5,
+  "acc_mean": 38.5044,
+  "acc_ci95": 0.6722,
+  "params_m": 12.4685,
+  "ms_per_episode": 160.3637
+}

@@ -1,0 +1,135 @@
+{"system": "selfcheck", "qid": "q0042", "gold_index": 3, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 1.2}
+{"system": "selfcheck", "qid": "q0043", "gold_index": 1, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.77}
+{"system": "selfcheck", "qid": "q0052", "gold_index": 2, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.76}
+{"system": "selfcheck", "qid": "q0053", "gold_index": 1, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.7}
+{"system": "selfcheck", "qid": "q0061", "gold_index": 0, "old_letter": "A", "pred_letter": "A", "pred_index": 0, "correct": true, "answer": "A", "elapsed_sec": 0.72}
+{"system": "selfcheck", "qid": "q0063", "gold_index": 3, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages do not support", "elapsed_sec": 0.62}
+{"system": "selfcheck", "qid": "q0064", "gold_index": 3, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.52}
+{"system": "selfcheck", "qid": "q0081", "gold_index": 2, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.69}
+{"system": "selfcheck", "qid": "q0082", "gold_index": 3, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.58}
+{"system": "selfcheck", "qid": "q0089", "gold_index": 0, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages do not support", "elapsed_sec": 0.7}
+{"system": "selfcheck", "qid": "q0122", "gold_index": 3, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.67}
+{"system": "selfcheck", "qid": "q0123", "gold_index": 1, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages do not support", "elapsed_sec": 0.81}
+{"system": "selfcheck", "qid": "q0128", "gold_index": 2, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.57}
+{"system": "selfcheck", "qid": "q0129", "gold_index": 2, "old_letter": "D", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.59}
+{"system": "selfcheck", "qid": "q0146", "gold_index": 2, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.64}
+{"system": "selfcheck", "qid": "q0147", "gold_index": 3, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.54}
+{"system": "selfcheck", "qid": "q0152", "gold_index": 2, "old_letter": "D", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.56}
+{"system": "selfcheck", "qid": "q0153", "gold_index": 1, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.47}
+{"system": "selfcheck", "qid": "q0192", "gold_index": 1, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.56}
+{"system": "selfcheck", "qid": "q0193", "gold_index": 2, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.68}
+{"system": "selfcheck", "qid": "q0194", "gold_index": 3, "old_letter": "D", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages do not support", "elapsed_sec": 0.7}
+{"system": "selfcheck", "qid": "q0195", "gold_index": 3, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.46}
+{"system": "selfcheck", "qid": "q0210", "gold_index": 3, "old_letter": "D", "pred_letter": "D", "pred_index": 3, "correct": true, "answer": "D", "elapsed_sec": 0.7}
+{"system": "selfcheck", "qid": "q0211", "gold_index": 3, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B\n\nThe passage [1]", "elapsed_sec": 0.56}
+{"system": "selfcheck", "qid": "q0212", "gold_index": 0, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages indicate that Italian", "elapsed_sec": 0.7}
+{"system": "selfcheck", "qid": "q0213", "gold_index": 2, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.46}
+{"system": "selfcheck", "qid": "q0228", "gold_index": 1, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.71}
+{"system": "selfcheck", "qid": "q0229", "gold_index": 2, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B\n\nThe passages indicate that Charles", "elapsed_sec": 0.79}
+{"system": "selfcheck", "qid": "q0242", "gold_index": 2, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.49}
+{"system": "selfcheck", "qid": "q0245", "gold_index": 0, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.63}
+{"system": "selfcheck", "qid": "q0246", "gold_index": 1, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passage states that Galileo", "elapsed_sec": 0.63}
+{"system": "selfcheck", "qid": "q0247", "gold_index": 0, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.69}
+{"system": "selfcheck", "qid": "q0248", "gold_index": 2, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.51}
+{"system": "selfcheck", "qid": "q0249", "gold_index": 2, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.54}
+{"system": "selfcheck", "qid": "q0250", "gold_index": 0, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B\n\nThe passages mention that \"", "elapsed_sec": 0.74}
+{"system": "selfcheck", "qid": "q0267", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.69}
+{"system": "selfcheck", "qid": "q0268", "gold_index": 0, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.55}
+{"system": "selfcheck", "qid": "q0292", "gold_index": 2, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.48}
+{"system": "selfcheck", "qid": "q0293", "gold_index": 0, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.52}
+{"system": "selfcheck", "qid": "q0301", "gold_index": 0, "old_letter": "D", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.55}
+{"system": "selfcheck", "qid": "q0302", "gold_index": 3, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.54}
+{"system": "selfcheck", "qid": "q0330", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.58}
+{"system": "selfcheck", "qid": "q0331", "gold_index": 3, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.51}
+{"system": "selfcheck", "qid": "q0339", "gold_index": 2, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.57}
+{"system": "selfcheck", "qid": "q0340", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.69}
+{"system": "selfcheck", "qid": "q0344", "gold_index": 2, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.69}
+{"system": "selfcheck", "qid": "q0345", "gold_index": 3, "old_letter": "B", "pred_letter": "D", "pred_index": 3, "correct": true, "answer": "D", "elapsed_sec": 0.56}
+{"system": "selfcheck", "qid": "q0369", "gold_index": 3, "old_letter": "D", "pred_letter": "D", "pred_index": 3, "correct": true, "answer": "D", "elapsed_sec": 0.53}
+{"system": "selfcheck", "qid": "q0370", "gold_index": 1, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.42}
+{"system": "selfcheck", "qid": "q0373", "gold_index": 3, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages do not support", "elapsed_sec": 0.76}
+{"system": "selfcheck", "qid": "q0374", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.46}
+{"system": "selfcheck", "qid": "q0375", "gold_index": 3, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.52}
+{"system": "selfcheck", "qid": "q0376", "gold_index": 1, "old_letter": "D", "pred_letter": "D", "pred_index": 3, "correct": false, "answer": "D", "elapsed_sec": 0.45}
+{"system": "selfcheck", "qid": "q0402", "gold_index": 1, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.44}
+{"system": "selfcheck", "qid": "q0403", "gold_index": 1, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.32}
+{"system": "selfcheck", "qid": "q0427", "gold_index": 0, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.62}
+{"system": "selfcheck", "qid": "q0428", "gold_index": 3, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.49}
+{"system": "selfcheck", "qid": "q0431", "gold_index": 0, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.57}
+{"system": "selfcheck", "qid": "q0432", "gold_index": 1, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.51}
+{"system": "selfcheck", "qid": "q0435", "gold_index": 1, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.56}
+{"system": "selfcheck", "qid": "q0436", "gold_index": 0, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.48}
+{"system": "selfcheck", "qid": "q0465", "gold_index": 3, "old_letter": "A", "pred_letter": "A", "pred_index": 0, "correct": false, "answer": "A", "elapsed_sec": 0.75}
+{"system": "selfcheck", "qid": "q0466", "gold_index": 0, "old_letter": "A", "pred_letter": "A", "pred_index": 0, "correct": true, "answer": "A", "elapsed_sec": 0.33}
+{"system": "selfcheck", "qid": "q0471", "gold_index": 2, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.61}
+{"system": "selfcheck", "qid": "q0472", "gold_index": 2, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.69}
+{"system": "selfcheck", "qid": "q0481", "gold_index": 0, "old_letter": "D", "pred_letter": "D", "pred_index": 3, "correct": false, "answer": "D", "elapsed_sec": 0.6}
+{"system": "selfcheck", "qid": "q0482", "gold_index": 2, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.39}
+{"system": "selfcheck", "qid": "q0507", "gold_index": 2, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.66}
+{"system": "selfcheck", "qid": "q0509", "gold_index": 2, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C\n\nThe passages do not support", "elapsed_sec": 0.72}
+{"system": "selfcheck", "qid": "q0510", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.66}
+{"system": "selfcheck", "qid": "q0527", "gold_index": 2, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.57}
+{"system": "selfcheck", "qid": "q0528", "gold_index": 0, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.52}
+{"system": "selfcheck", "qid": "q0536", "gold_index": 3, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.68}
+{"system": "selfcheck", "qid": "q0537", "gold_index": 2, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.51}
+{"system": "selfcheck", "qid": "q0551", "gold_index": 2, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.61}
+{"system": "selfcheck", "qid": "q0552", "gold_index": 3, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.42}
+{"system": "selfcheck", "qid": "q0553", "gold_index": 0, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.58}
+{"system": "selfcheck", "qid": "q0554", "gold_index": 3, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.51}
+{"system": "selfcheck", "qid": "q0577", "gold_index": 1, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.64}
+{"system": "selfcheck", "qid": "q0601", "gold_index": 3, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.57}
+{"system": "selfcheck", "qid": "q0602", "gold_index": 0, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.5}
+{"system": "selfcheck", "qid": "q0608", "gold_index": 2, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.5}
+{"system": "selfcheck", "qid": "q0609", "gold_index": 1, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.54}
+{"system": "selfcheck", "qid": "q0612", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.56}
+{"system": "selfcheck", "qid": "q0613", "gold_index": 3, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.46}
+{"system": "selfcheck", "qid": "q0620", "gold_index": 1, "old_letter": "D", "pred_letter": "D", "pred_index": 3, "correct": false, "answer": "D", "elapsed_sec": 0.55}
+{"system": "selfcheck", "qid": "q0621", "gold_index": 0, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.6}
+{"system": "selfcheck", "qid": "q0626", "gold_index": 2, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.59}
+{"system": "selfcheck", "qid": "q0627", "gold_index": 1, "old_letter": "B", "pred_letter": "A", "pred_index": 0, "correct": false, "answer": "A", "elapsed_sec": 0.5}
+{"system": "selfcheck", "qid": "q0634", "gold_index": 1, "old_letter": "A", "pred_letter": "D", "pred_index": 3, "correct": false, "answer": "D", "elapsed_sec": 0.48}
+{"system": "selfcheck", "qid": "q0635", "gold_index": 2, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.41}
+{"system": "selfcheck", "qid": "q0646", "gold_index": 0, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.5}
+{"system": "selfcheck", "qid": "q0647", "gold_index": 3, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.53}
+{"system": "selfcheck", "qid": "q0648", "gold_index": 2, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.54}
+{"system": "selfcheck", "qid": "q0651", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.52}
+{"system": "selfcheck", "qid": "q0652", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.31}
+{"system": "selfcheck", "qid": "q0684", "gold_index": 1, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.57}
+{"system": "selfcheck", "qid": "q0685", "gold_index": 3, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.43}
+{"system": "selfcheck", "qid": "q0696", "gold_index": 1, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.54}
+{"system": "selfcheck", "qid": "q0697", "gold_index": 3, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages mention that travelers", "elapsed_sec": 0.79}
+{"system": "selfcheck", "qid": "q0731", "gold_index": 1, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.45}
+{"system": "selfcheck", "qid": "q0732", "gold_index": 0, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.5}
+{"system": "selfcheck", "qid": "q0739", "gold_index": 3, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.79}
+{"system": "selfcheck", "qid": "q0740", "gold_index": 2, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.23}
+{"system": "selfcheck", "qid": "q0743", "gold_index": 3, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.66}
+{"system": "selfcheck", "qid": "q0744", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.64}
+{"system": "selfcheck", "qid": "q0749", "gold_index": 3, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.56}
+{"system": "selfcheck", "qid": "q0750", "gold_index": 0, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.62}
+{"system": "selfcheck", "qid": "q0772", "gold_index": 1, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages discuss various aspects", "elapsed_sec": 0.69}
+{"system": "selfcheck", "qid": "q0773", "gold_index": 1, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages highlight that Jerusalem", "elapsed_sec": 0.73}
+{"system": "selfcheck", "qid": "q0781", "gold_index": 0, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages do not support", "elapsed_sec": 0.75}
+{"system": "selfcheck", "qid": "q0782", "gold_index": 1, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.6}
+{"system": "selfcheck", "qid": "q0790", "gold_index": 0, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.46}
+{"system": "selfcheck", "qid": "q0795", "gold_index": 3, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.5}
+{"system": "selfcheck", "qid": "q0796", "gold_index": 3, "old_letter": "A", "pred_letter": "D", "pred_index": 3, "correct": true, "answer": "D", "elapsed_sec": 0.5}
+{"system": "selfcheck", "qid": "q0803", "gold_index": 2, "old_letter": "D", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.52}
+{"system": "selfcheck", "qid": "q0804", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.39}
+{"system": "selfcheck", "qid": "q0816", "gold_index": 2, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.42}
+{"system": "selfcheck", "qid": "q0817", "gold_index": 1, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.51}
+{"system": "selfcheck", "qid": "q0841", "gold_index": 0, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.52}
+{"system": "selfcheck", "qid": "q0842", "gold_index": 0, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passage [1]", "elapsed_sec": 0.79}
+{"system": "selfcheck", "qid": "q0847", "gold_index": 2, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.58}
+{"system": "selfcheck", "qid": "q0848", "gold_index": 1, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.48}
+{"system": "selfcheck", "qid": "q0851", "gold_index": 3, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.55}
+{"system": "selfcheck", "qid": "q0854", "gold_index": 3, "old_letter": "A", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C\n\nThe passages suggest that ms", "elapsed_sec": 0.68}
+{"system": "selfcheck", "qid": "q0855", "gold_index": 3, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.3}
+{"system": "selfcheck", "qid": "q0862", "gold_index": 2, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.51}
+{"system": "selfcheck", "qid": "q0863", "gold_index": 3, "old_letter": "B", "pred_letter": "C", "pred_index": 2, "correct": false, "answer": "C", "elapsed_sec": 0.48}
+{"system": "selfcheck", "qid": "q0870", "gold_index": 2, "old_letter": "D", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C", "elapsed_sec": 0.54}
+{"system": "selfcheck", "qid": "q0887", "gold_index": 2, "old_letter": "C", "pred_letter": "C", "pred_index": 2, "correct": true, "answer": "C\n\nThe passages do not mention", "elapsed_sec": 0.82}
+{"system": "selfcheck", "qid": "q0888", "gold_index": 0, "old_letter": "A", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.64}
+{"system": "selfcheck", "qid": "q0890", "gold_index": 0, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.57}
+{"system": "selfcheck", "qid": "q0891", "gold_index": 3, "old_letter": "C", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.37}
+{"system": "selfcheck", "qid": "q0899", "gold_index": 1, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": true, "answer": "B", "elapsed_sec": 0.47}
+{"system": "selfcheck", "qid": "q0900", "gold_index": 3, "old_letter": "B", "pred_letter": "B", "pred_index": 1, "correct": false, "answer": "B", "elapsed_sec": 0.36}

@@ -1,0 +1,3813 @@
+{
+  "entities": [
+    {
+      "id": "t01",
+      "name": "深度学习",
+      "type": "topic"
+    },
+    {
+      "id": "t02",
+      "name": "强化学习",
+      "type": "topic"
+    },
+    {
+      "id": "t03",
+      "name": "计算机视觉",
+      "type": "topic"
+    },
+    {
+      "id": "t04",
+      "name": "自然语言处理",
+      "type": "topic"
+    },
+    {
+      "id": "t05",
+      "name": "知识图谱",
+      "type": "topic"
+    },
+    {
+      "id": "t06",
+      "name": "图神经网络",
+      "type": "topic"
+    },
+    {
+      "id": "t07",
+      "name": "生成模型",
+      "type": "topic"
+    },
+    {
+      "id": "t08",
+      "name": "多模态",
+      "type": "topic"
+    },
+    {
+      "id": "t09",
+      "name": "可解释AI",
+      "type": "topic"
+    },
+    {
+      "id": "t10",
+      "name": "联邦学习",
+      "type": "topic"
+    },
+    {
+      "id": "t11",
+      "name": "因果推断",
+      "type": "topic"
+    },
+    {
+      "id": "t12",
+      "name": "机器学习",
+      "type": "topic"
+    },
+    {
+      "id": "t13",
+      "name": "人工智能",
+      "type": "topic"
+    },
+    {
+      "id": "t14",
+      "name": "数据挖掘",
+      "type": "topic"
+    },
+    {
+      "id": "t15",
+      "name": "综合科学",
+      "type": "topic"
+    },
+    {
+      "id": "t16",
+      "name": "推理",
+      "type": "topic"
+    },
+    {
+      "id": "t17",
+      "name": "表示学习",
+      "type": "topic"
+    },
+    {
+      "id": "t18",
+      "name": "AI伦理",
+      "type": "topic"
+    },
+    {
+      "id": "y01",
+      "name": "中国",
+      "type": "country",
+      "topics": [
+        "t01",
+        "t03",
+        "t04",
+        "t05",
+        "t09",
+        "t10",
+        "t12",
+        "t13",
+        "t17"
+      ]
+    },
+    {
+      "id": "y02",
+      "name": "美国",
+      "type": "country",
+      "topics": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t07",
+        "t08",
+        "t09",
+        "t11",
+        "t12",
+        "t13",
+        "t16",
+        "t18"
+      ]
+    },
+    {
+      "id": "y03",
+      "name": "加拿大",
+      "type": "country",
+      "topics": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t07",
+        "t12",
+        "t17"
+      ]
+    },
+    {
+      "id": "y04",
+      "name": "英国",
+      "type": "country",
+      "topics": [
+        "t01",
+        "t02",
+        "t06",
+        "t13"
+      ]
+    },
+    {
+      "id": "c01",
+      "name": "北京",
+      "type": "city",
+      "country": "y01",
+      "topics": [
+        "t01",
+        "t03",
+        "t04",
+        "t05",
+        "t09",
+        "t10",
+        "t12",
+        "t13",
+        "t17"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": "南京",
+      "type": "city",
+      "country": "y01",
+      "topics": [
+        "t12",
+        "t13"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": "帕洛阿尔托",
+      "type": "city",
+      "country": "y02",
+      "topics": [
+        "t01",
+        "t03",
+        "t04",
+        "t08",
+        "t12"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": "剑桥",
+      "type": "city",
+      "country": "y02",
+      "topics": [
+        "t09",
+        "t13"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": "多伦多",
+      "type": "city",
+      "country": "y03",
+      "topics": [
+        "t01",
+        "t03",
+        "t12"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": "蒙特利尔",
+      "type": "city",
+      "country": "y03",
+      "topics": [
+        "t01",
+        "t04",
+        "t05",
+        "t07",
+        "t17"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": "纽约",
+      "type": "city",
+      "country": "y02",
+      "topics": [
+        "t01",
+        "t03",
+        "t08",
+        "t18"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": "山景城",
+      "type": "city",
+      "country": "y02",
+      "topics": [
+        "t01",
+        "t04",
+        "t05",
+        "t16"
+      ]
+    },
+    {
+      "id": "c09",
+      "name": "伦敦",
+      "type": "city",
+      "country": "y04",
+      "topics": [
+        "t01",
+        "t02",
+        "t06",
+        "t13"
+      ]
+    },
+    {
+      "id": "c10",
+      "name": "伯克利",
+      "type": "city",
+      "country": "y02",
+      "topics": [
+        "t03",
+        "t07",
+        "t13",
+        "t18"
+      ]
+    },
+    {
+      "id": "c11",
+      "name": "洛杉矶",
+      "type": "city",
+      "country": "y02",
+      "topics": [
+        "t11",
+        "t13"
+      ]
+    },
+    {
+      "id": "c12",
+      "name": "旧金山",
+      "type": "city",
+      "country": "y02",
+      "topics": [
+        "t01",
+        "t03",
+        "t07",
+        "t08"
+      ]
+    },
+    {
+      "id": "c13",
+      "name": "埃德蒙顿",
+      "type": "city",
+      "country": "y03",
+      "topics": [
+        "t02"
+      ]
+    },
+    {
+      "id": "c14",
+      "name": "阿默斯特",
+      "type": "city",
+      "country": "y02",
+      "topics": [
+        "t02"
+      ]
+    },
+    {
+      "id": "i01",
+      "name": "清华大学",
+      "type": "institution",
+      "city": "c01",
+      "country": "y01",
+      "topics": [
+        "t04",
+        "t05",
+        "t09",
+        "t13",
+        "t17"
+      ]
+    },
+    {
+      "id": "i02",
+      "name": "北京大学",
+      "type": "institution",
+      "city": "c01",
+      "country": "y01",
+      "topics": [
+        "t10",
+        "t12"
+      ]
+    },
+    {
+      "id": "i03",
+      "name": "南京大学",
+      "type": "institution",
+      "city": "c02",
+      "country": "y01",
+      "topics": [
+        "t12",
+        "t13"
+      ]
+    },
+    {
+      "id": "i04",
+      "name": "斯坦福大学",
+      "type": "institution",
+      "city": "c03",
+      "country": "y02",
+      "topics": [
+        "t01",
+        "t03",
+        "t04",
+        "t08",
+        "t12"
+      ]
+    },
+    {
+      "id": "i05",
+      "name": "麻省理工学院",
+      "type": "institution",
+      "city": "c04",
+      "country": "y02",
+      "topics": [
+        "t09",
+        "t13"
+      ]
+    },
+    {
+      "id": "i06",
+      "name": "多伦多大学",
+      "type": "institution",
+      "city": "c05",
+      "country": "y03",
+      "topics": [
+        "t01",
+        "t03",
+        "t12"
+      ]
+    },
+    {
+      "id": "i07",
+      "name": "蒙特利尔大学",
+      "type": "institution",
+      "city": "c06",
+      "country": "y03",
+      "topics": [
+        "t01",
+        "t04",
+        "t05",
+        "t07",
+        "t17"
+      ]
+    },
+    {
+      "id": "i08",
+      "name": "纽约大学",
+      "type": "institution",
+      "city": "c07",
+      "country": "y02",
+      "topics": [
+        "t01",
+        "t03",
+        "t08",
+        "t18"
+      ]
+    },
+    {
+      "id": "i09",
+      "name": "微软亚洲研究院",
+      "type": "institution",
+      "city": "c01",
+      "country": "y01",
+      "topics": [
+        "t01",
+        "t03"
+      ]
+    },
+    {
+      "id": "i10",
+      "name": "谷歌研究院",
+      "type": "institution",
+      "city": "c08",
+      "country": "y02",
+      "topics": [
+        "t01",
+        "t04",
+        "t05",
+        "t16"
+      ]
+    },
+    {
+      "id": "i11",
+      "name": "DeepMind",
+      "type": "institution",
+      "city": "c09",
+      "country": "y04",
+      "topics": [
+        "t01",
+        "t02",
+        "t06",
+        "t13"
+      ]
+    },
+    {
+      "id": "i12",
+      "name": "加州大学伯克利分校",
+      "type": "institution",
+      "city": "c10",
+      "country": "y02",
+      "topics": [
+        "t03",
+        "t07",
+        "t13",
+        "t18"
+      ]
+    },
+    {
+      "id": "i13",
+      "name": "加州大学洛杉矶分校",
+      "type": "institution",
+      "city": "c11",
+      "country": "y02",
+      "topics": [
+        "t11",
+        "t13"
+      ]
+    },
+    {
+      "id": "i14",
+      "name": "OpenAI",
+      "type": "institution",
+      "city": "c12",
+      "country": "y02",
+      "topics": [
+        "t01",
+        "t03",
+        "t07",
+        "t08"
+      ]
+    },
+    {
+      "id": "i15",
+      "name": "阿尔伯塔大学",
+      "type": "institution",
+      "city": "c13",
+      "country": "y03",
+      "topics": [
+        "t02"
+      ]
+    },
+    {
+      "id": "i16",
+      "name": "马萨诸塞大学",
+      "type": "institution",
+      "city": "c14",
+      "country": "y02",
+      "topics": [
+        "t02"
+      ]
+    },
+    {
+      "id": "v01",
+      "name": "NeurIPS",
+      "type": "venue",
+      "field": "t12",
+      "topics": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t07",
+        "t08",
+        "t12",
+        "t13",
+        "t16",
+        "t17"
+      ]
+    },
+    {
+      "id": "v02",
+      "name": "ICML",
+      "type": "venue",
+      "field": "t12",
+      "topics": [
+        "t01",
+        "t03",
+        "t04",
+        "t07",
+        "t08",
+        "t12"
+      ]
+    },
+    {
+      "id": "v03",
+      "name": "ICLR",
+      "type": "venue",
+      "field": "t12",
+      "topics": [
+        "t01",
+        "t03",
+        "t04",
+        "t05",
+        "t06",
+        "t07",
+        "t12"
+      ]
+    },
+    {
+      "id": "v04",
+      "name": "CVPR",
+      "type": "venue",
+      "field": "t03",
+      "topics": [
+        "t01",
+        "t03",
+        "t08"
+      ]
+    },
+    {
+      "id": "v05",
+      "name": "ICCV",
+      "type": "venue",
+      "field": "t03",
+      "topics": [
+        "t03",
+        "t08"
+      ]
+    },
+    {
+      "id": "v06",
+      "name": "ACL",
+      "type": "venue",
+      "field": "t04",
+      "topics": [
+        "t01",
+        "t04"
+      ]
+    },
+    {
+      "id": "v07",
+      "name": "AAAI",
+      "type": "venue",
+      "field": "t13",
+      "topics": [
+        "t05",
+        "t08",
+        "t09",
+        "t13",
+        "t17",
+        "t18"
+      ]
+    },
+    {
+      "id": "v08",
+      "name": "IJCAI",
+      "type": "venue",
+      "field": "t13",
+      "topics": [
+        "t01",
+        "t04",
+        "t05",
+        "t06",
+        "t09",
+        "t13",
+        "t17"
+      ]
+    },
+    {
+      "id": "v09",
+      "name": "KDD",
+      "type": "venue",
+      "field": "t14",
+      "topics": [
+        "t14"
+      ]
+    },
+    {
+      "id": "v10",
+      "name": "Nature",
+      "type": "venue",
+      "field": "t15",
+      "topics": [
+        "t01",
+        "t02",
+        "t03",
+        "t05",
+        "t07",
+        "t12",
+        "t13",
+        "t15"
+      ]
+    },
+    {
+      "id": "v11",
+      "name": "TPAMI",
+      "type": "venue",
+      "field": "t03",
+      "topics": [
+        "t01",
+        "t03",
+        "t04",
+        "t05",
+        "t17"
+      ]
+    },
+    {
+      "id": "v12",
+      "name": "JMLR",
+      "type": "venue",
+      "field": "t12",
+      "topics": [
+        "t10",
+        "t12"
+      ]
+    },
+    {
+      "id": "v13",
+      "name": "Science",
+      "type": "venue",
+      "field": "t15",
+      "topics": [
+        "t01",
+        "t02",
+        "t13",
+        "t15"
+      ]
+    },
+    {
+      "id": "v14",
+      "name": "IEEE Intelligent Systems",
+      "type": "venue",
+      "field": "t13",
+      "topics": [
+        "t13"
+      ]
+    },
+    {
+      "id": "a01",
+      "name": "2018年图灵奖",
+      "type": "award",
+      "award_name": "图灵奖",
+      "year": 2018,
+      "topics": [
+        "t01",
+        "t03",
+        "t05",
+        "t07",
+        "t12"
+      ]
+    },
+    {
+      "id": "a02",
+      "name": "2011年图灵奖",
+      "type": "award",
+      "award_name": "图灵奖",
+      "year": 2011,
+      "topics": [
+        "t11",
+        "t13"
+      ]
+    },
+    {
+      "id": "a03",
+      "name": "2024年图灵奖",
+      "type": "award",
+      "award_name": "图灵奖",
+      "year": 2024,
+      "topics": [
+        "t02"
+      ]
+    },
+    {
+      "id": "a04",
+      "name": "2016年斯隆研究奖",
+      "type": "award",
+      "award_name": "斯隆研究奖",
+      "year": 2016,
+      "topics": [
+        "t03",
+        "t08"
+      ]
+    },
+    {
+      "id": "a05",
+      "name": "2014年斯隆研究奖",
+      "type": "award",
+      "award_name": "斯隆研究奖",
+      "year": 2014,
+      "topics": [
+        "t01",
+        "t12"
+      ]
+    },
+    {
+      "id": "a06",
+      "name": "2018年马尔奖",
+      "type": "award",
+      "award_name": "马尔奖",
+      "year": 2018,
+      "topics": [
+        "t01",
+        "t03"
+      ]
+    },
+    {
+      "id": "a07",
+      "name": "2017年国家自然科学奖",
+      "type": "award",
+      "award_name": "国家自然科学奖",
+      "year": 2017,
+      "topics": [
+        "t12",
+        "t13"
+      ]
+    },
+    {
+      "id": "a08",
+      "name": "2015年国家自然科学奖",
+      "type": "award",
+      "award_name": "国家自然科学奖",
+      "year": 2015,
+      "topics": [
+        "t09",
+        "t13"
+      ]
+    },
+    {
+      "id": "a09",
+      "name": "2020年ACL最佳论文奖",
+      "type": "award",
+      "award_name": "ACL最佳论文奖",
+      "year": 2020,
+      "topics": [
+        "t01",
+        "t04"
+      ]
+    },
+    {
+      "id": "a10",
+      "name": "2021年麦克阿瑟奖",
+      "type": "award",
+      "award_name": "麦克阿瑟奖",
+      "year": 2021,
+      "topics": [
+        "t08",
+        "t18"
+      ]
+    },
+    {
+      "id": "r01",
+      "name": "约书亚·本吉奥",
+      "type": "researcher",
+      "institution": "i07",
+      "topics": [
+        "t01",
+        "t05",
+        "t07"
+      ],
+      "awards": [
+        "a01"
+      ],
+      "advisor": null,
+      "award_names": [
+        "图灵奖"
+      ]
+    },
+    {
+      "id": "r02",
+      "name": "杰弗里·辛顿",
+      "type": "researcher",
+      "institution": "i06",
+      "topics": [
+        "t01",
+        "t12"
+      ],
+      "awards": [
+        "a01"
+      ],
+      "advisor": null,
+      "award_names": [
+        "图灵奖"
+      ]
+    },
+    {
+      "id": "r03",
+      "name": "杨立昆",
+      "type": "researcher",
+      "institution": "i08",
+      "topics": [
+        "t01",
+        "t03"
+      ],
+      "awards": [
+        "a01"
+      ],
+      "advisor": "r02",
+      "award_names": [
+        "图灵奖"
+      ]
+    },
+    {
+      "id": "r04",
+      "name": "李飞飞",
+      "type": "researcher",
+      "institution": "i04",
+      "topics": [
+        "t03",
+        "t08"
+      ],
+      "awards": [
+        "a04"
+      ],
+      "advisor": null,
+      "award_names": [
+        "斯隆研究奖"
+      ]
+    },
+    {
+      "id": "r05",
+      "name": "吴恩达",
+      "type": "researcher",
+      "institution": "i04",
+      "topics": [
+        "t01",
+        "t12"
+      ],
+      "awards": [
+        "a05"
+      ],
+      "advisor": null,
+      "award_names": [
+        "斯隆研究奖"
+      ]
+    },
+    {
+      "id": "r06",
+      "name": "何恺明",
+      "type": "researcher",
+      "institution": "i09",
+      "topics": [
+        "t01",
+        "t03"
+      ],
+      "awards": [
+        "a06"
+      ],
+      "advisor": "r07",
+      "award_names": [
+        "马尔奖"
+      ]
+    },
+    {
+      "id": "r07",
+      "name": "孙剑",
+      "type": "researcher",
+      "institution": "i09",
+      "topics": [
+        "t03"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r08",
+      "name": "周志华",
+      "type": "researcher",
+      "institution": "i03",
+      "topics": [
+        "t12",
+        "t13"
+      ],
+      "awards": [
+        "a07"
+      ],
+      "advisor": null,
+      "award_names": [
+        "国家自然科学奖"
+      ]
+    },
+    {
+      "id": "r09",
+      "name": "张钹",
+      "type": "researcher",
+      "institution": "i01",
+      "topics": [
+        "t09",
+        "t13"
+      ],
+      "awards": [
+        "a08"
+      ],
+      "advisor": null,
+      "award_names": [
+        "国家自然科学奖"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "朱迪亚·珀尔",
+      "type": "researcher",
+      "institution": "i13",
+      "topics": [
+        "t11",
+        "t13"
+      ],
+      "awards": [
+        "a02"
+      ],
+      "advisor": null,
+      "award_names": [
+        "图灵奖"
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "斯图尔特·罗素",
+      "type": "researcher",
+      "institution": "i12",
+      "topics": [
+        "t13",
+        "t18"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r12",
+      "name": "克里斯托弗·曼宁",
+      "type": "researcher",
+      "institution": "i04",
+      "topics": [
+        "t01",
+        "t04"
+      ],
+      "awards": [
+        "a09"
+      ],
+      "advisor": null,
+      "award_names": [
+        "ACL最佳论文奖"
+      ]
+    },
+    {
+      "id": "r13",
+      "name": "伊利亚·苏茨克维",
+      "type": "researcher",
+      "institution": "i14",
+      "topics": [
+        "t01",
+        "t07"
+      ],
+      "awards": [],
+      "advisor": "r02",
+      "award_names": []
+    },
+    {
+      "id": "r14",
+      "name": "德米斯·哈萨比斯",
+      "type": "researcher",
+      "institution": "i11",
+      "topics": [
+        "t02",
+        "t13"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r15",
+      "name": "理查德·萨顿",
+      "type": "researcher",
+      "institution": "i15",
+      "topics": [
+        "t02"
+      ],
+      "awards": [
+        "a03"
+      ],
+      "advisor": null,
+      "award_names": [
+        "图灵奖"
+      ]
+    },
+    {
+      "id": "r16",
+      "name": "安德鲁·巴托",
+      "type": "researcher",
+      "institution": "i16",
+      "topics": [
+        "t02"
+      ],
+      "awards": [
+        "a03"
+      ],
+      "advisor": null,
+      "award_names": [
+        "图灵奖"
+      ]
+    },
+    {
+      "id": "r17",
+      "name": "凯特·克劳福德",
+      "type": "researcher",
+      "institution": "i08",
+      "topics": [
+        "t08",
+        "t18"
+      ],
+      "awards": [
+        "a10"
+      ],
+      "advisor": null,
+      "award_names": [
+        "麦克阿瑟奖"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "阿希什·瓦斯瓦尼",
+      "type": "researcher",
+      "institution": "i10",
+      "topics": [
+        "t01",
+        "t04"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r19",
+      "name": "诺姆·沙泽尔",
+      "type": "researcher",
+      "institution": "i10",
+      "topics": [
+        "t01",
+        "t04"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r20",
+      "name": "亚历克斯·克里热夫斯基",
+      "type": "researcher",
+      "institution": "i06",
+      "topics": [
+        "t01",
+        "t03"
+      ],
+      "awards": [],
+      "advisor": "r02",
+      "award_names": []
+    },
+    {
+      "id": "r21",
+      "name": "伊恩·古德费洛",
+      "type": "researcher",
+      "institution": "i07",
+      "topics": [
+        "t01",
+        "t07"
+      ],
+      "awards": [],
+      "advisor": "r01",
+      "award_names": []
+    },
+    {
+      "id": "r22",
+      "name": "雅各布·德夫林",
+      "type": "researcher",
+      "institution": "i10",
+      "topics": [
+        "t04"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r23",
+      "name": "彼得·韦利奇科维奇",
+      "type": "researcher",
+      "institution": "i11",
+      "topics": [
+        "t01",
+        "t06"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r24",
+      "name": "安托万·博尔德",
+      "type": "researcher",
+      "institution": "i07",
+      "topics": [
+        "t05",
+        "t17"
+      ],
+      "awards": [],
+      "advisor": "r01",
+      "award_names": []
+    },
+    {
+      "id": "r25",
+      "name": "王振",
+      "type": "researcher",
+      "institution": "i01",
+      "topics": [
+        "t05",
+        "t17"
+      ],
+      "awards": [],
+      "advisor": "r09",
+      "award_names": []
+    },
+    {
+      "id": "r26",
+      "name": "亚历克·拉德福德",
+      "type": "researcher",
+      "institution": "i14",
+      "topics": [
+        "t03",
+        "t08"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r27",
+      "name": "杰森·魏",
+      "type": "researcher",
+      "institution": "i10",
+      "topics": [
+        "t04",
+        "t16"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r28",
+      "name": "帕特里克·刘易斯",
+      "type": "researcher",
+      "institution": "i10",
+      "topics": [
+        "t04",
+        "t05"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r29",
+      "name": "乔纳森·何",
+      "type": "researcher",
+      "institution": "i12",
+      "topics": [
+        "t03",
+        "t07"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r30",
+      "name": "迪米特里·巴赫达瑙",
+      "type": "researcher",
+      "institution": "i07",
+      "topics": [
+        "t01",
+        "t04"
+      ],
+      "awards": [],
+      "advisor": "r01",
+      "award_names": []
+    },
+    {
+      "id": "r31",
+      "name": "沃尔科·姆尼赫",
+      "type": "researcher",
+      "institution": "i11",
+      "topics": [
+        "t01",
+        "t02"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r32",
+      "name": "蒂姆·米勒",
+      "type": "researcher",
+      "institution": "i05",
+      "topics": [
+        "t09",
+        "t13"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r33",
+      "name": "张强",
+      "type": "researcher",
+      "institution": "i02",
+      "topics": [
+        "t10",
+        "t12"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "r34",
+      "name": "李航",
+      "type": "researcher",
+      "institution": "i01",
+      "topics": [
+        "t04",
+        "t05"
+      ],
+      "awards": [],
+      "advisor": "r09",
+      "award_names": []
+    },
+    {
+      "id": "r35",
+      "name": "王海峰",
+      "type": "researcher",
+      "institution": "i01",
+      "topics": [
+        "t04",
+        "t13"
+      ],
+      "awards": [],
+      "advisor": null,
+      "award_names": []
+    },
+    {
+      "id": "p01",
+      "name": "Attention Is All You Need",
+      "type": "paper",
+      "year": 2017,
+      "venue": "v01",
+      "topics": [
+        "t01",
+        "t04",
+        "t07"
+      ],
+      "authors": [
+        "r18",
+        "r19",
+        "r13"
+      ],
+      "cites": []
+    },
+    {
+      "id": "p02",
+      "name": "Deep Residual Learning for Image Recognition",
+      "type": "paper",
+      "year": 2016,
+      "venue": "v04",
+      "topics": [
+        "t01",
+        "t03"
+      ],
+      "authors": [
+        "r06",
+        "r07"
+      ],
+      "cites": [
+        "p03"
+      ]
+    },
+    {
+      "id": "p03",
+      "name": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "type": "paper",
+      "year": 2012,
+      "venue": "v01",
+      "topics": [
+        "t01",
+        "t03",
+        "t07",
+        "t12"
+      ],
+      "authors": [
+        "r20",
+        "r13",
+        "r02"
+      ],
+      "cites": []
+    },
+    {
+      "id": "p04",
+      "name": "Generative Adversarial Networks",
+      "type": "paper",
+      "year": 2014,
+      "venue": "v01",
+      "topics": [
+        "t01",
+        "t05",
+        "t07"
+      ],
+      "authors": [
+        "r21",
+        "r01"
+      ],
+      "cites": []
+    },
+    {
+      "id": "p05",
+      "name": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "type": "paper",
+      "year": 2019,
+      "venue": "v06",
+      "topics": [
+        "t01",
+        "t04"
+      ],
+      "authors": [
+        "r22",
+        "r12"
+      ],
+      "cites": [
+        "p01"
+      ]
+    },
+    {
+      "id": "p06",
+      "name": "Language Models are Few-Shot Learners",
+      "type": "paper",
+      "year": 2020,
+      "venue": "v01",
+      "topics": [
+        "t01",
+        "t03",
+        "t04",
+        "t07",
+        "t08"
+      ],
+      "authors": [
+        "r13",
+        "r26"
+      ],
+      "cites": [
+        "p05"
+      ]
+    },
+    {
+      "id": "p07",
+      "name": "Graph Attention Networks",
+      "type": "paper",
+      "year": 2018,
+      "venue": "v03",
+      "topics": [
+        "t01",
+        "t05",
+        "t06",
+        "t07"
+      ],
+      "authors": [
+        "r23",
+        "r01"
+      ],
+      "cites": [
+        "p02"
+      ]
+    },
+    {
+      "id": "p08",
+      "name": "Translating Embeddings for Modeling Multi-relational Data",
+      "type": "paper",
+      "year": 2013,
+      "venue": "v01",
+      "topics": [
+        "t01",
+        "t05",
+        "t07",
+        "t17"
+      ],
+      "authors": [
+        "r24",
+        "r01"
+      ],
+      "cites": []
+    },
+    {
+      "id": "p09",
+      "name": "Knowledge Graph Embedding by Translating on Hyperplanes",
+      "type": "paper",
+      "year": 2014,
+      "venue": "v07",
+      "topics": [
+        "t05",
+        "t17"
+      ],
+      "authors": [
+        "r25"
+      ],
+      "cites": [
+        "p08"
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Learning Transferable Visual Models From Natural Language Supervision",
+      "type": "paper",
+      "year": 2021,
+      "venue": "v02",
+      "topics": [
+        "t01",
+        "t03",
+        "t07",
+        "t08"
+      ],
+      "authors": [
+        "r26",
+        "r13"
+      ],
+      "cites": [
+        "p03"
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "type": "paper",
+      "year": 2022,
+      "venue": "v01",
+      "topics": [
+        "t04",
+        "t16"
+      ],
+      "authors": [
+        "r27"
+      ],
+      "cites": [
+        "p06"
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "type": "paper",
+      "year": 2020,
+      "venue": "v01",
+      "topics": [
+        "t04",
+        "t05"
+      ],
+      "authors": [
+        "r28"
+      ],
+      "cites": [
+        "p05"
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Deep Learning",
+      "type": "paper",
+      "year": 2015,
+      "venue": "v10",
+      "topics": [
+        "t01",
+        "t03",
+        "t05",
+        "t07",
+        "t12"
+      ],
+      "authors": [
+        "r01",
+        "r02",
+        "r03"
+      ],
+      "cites": []
+    },
+    {
+      "id": "p14",
+      "name": "Mastering the Game of Go with Deep Neural Networks and Tree Search",
+      "type": "paper",
+      "year": 2016,
+      "venue": "v10",
+      "topics": [
+        "t01",
+        "t02",
+        "t13"
+      ],
+      "authors": [
+        "r14",
+        "r31"
+      ],
+      "cites": [
+        "p03"
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Human-level Control through Deep Reinforcement Learning",
+      "type": "paper",
+      "year": 2015,
+      "venue": "v10",
+      "topics": [
+        "t01",
+        "t02",
+        "t13"
+      ],
+      "authors": [
+        "r31",
+        "r14"
+      ],
+      "cites": [
+        "p03"
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Explainable Artificial Intelligence: A Survey",
+      "type": "paper",
+      "year": 2016,
+      "venue": "v07",
+      "topics": [
+        "t09",
+        "t13"
+      ],
+      "authors": [
+        "r32"
+      ],
+      "cites": [
+        "p13"
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "Federated Learning: Challenges, Methods, and Future Directions",
+      "type": "paper",
+      "year": 2020,
+      "venue": "v12",
+      "topics": [
+        "t10",
+        "t12"
+      ],
+      "authors": [
+        "r33"
+      ],
+      "cites": [
+        "p13"
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "A Survey on Knowledge Graphs: Representation, Acquisition and Applications",
+      "type": "paper",
+      "year": 2021,
+      "venue": "v11",
+      "topics": [
+        "t04",
+        "t05",
+        "t17"
+      ],
+      "authors": [
+        "r25",
+        "r34"
+      ],
+      "cites": [
+        "p08",
+        "p09"
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "Segment Anything",
+      "type": "paper",
+      "year": 2023,
+      "venue": "v05",
+      "topics": [
+        "t03",
+        "t08"
+      ],
+      "authors": [
+        "r26"
+      ],
+      "cites": [
+        "p10"
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "Diffusion Models Beat GANs on Image Synthesis",
+      "type": "paper",
+      "year": 2021,
+      "venue": "v01",
+      "topics": [
+        "t03",
+        "t07"
+      ],
+      "authors": [
+        "r29"
+      ],
+      "cites": [
+        "p04"
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "type": "paper",
+      "year": 2024,
+      "venue": "v02",
+      "topics": [
+        "t01",
+        "t04"
+      ],
+      "authors": [
+        "r30"
+      ],
+      "cites": [
+        "p01"
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
+      "type": "paper",
+      "year": 2018,
+      "venue": "v13",
+      "topics": [
+        "t01",
+        "t02",
+        "t13"
+      ],
+      "authors": [
+        "r14",
+        "r31"
+      ],
+      "cites": [
+        "p14"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Playing Atari with Deep Reinforcement Learning",
+      "type": "paper",
+      "year": 2013,
+      "venue": "v01",
+      "topics": [
+        "t01",
+        "t02",
+        "t13"
+      ],
+      "authors": [
+        "r31",
+        "r14"
+      ],
+      "cites": []
+    },
+    {
+      "id": "p24",
+      "name": "Denoising Diffusion Probabilistic Models",
+      "type": "paper",
+      "year": 2020,
+      "venue": "v01",
+      "topics": [
+        "t03",
+        "t07"
+      ],
+      "authors": [
+        "r29"
+      ],
+      "cites": [
+        "p04"
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "type": "paper",
+      "year": 2015,
+      "venue": "v03",
+      "topics": [
+        "t01",
+        "t04",
+        "t05",
+        "t07"
+      ],
+      "authors": [
+        "r30",
+        "r01"
+      ],
+      "cites": []
+    },
+    {
+      "id": "p26",
+      "name": "Deep Visual-Semantic Alignments for Generating Image Descriptions",
+      "type": "paper",
+      "year": 2015,
+      "venue": "v04",
+      "topics": [
+        "t03",
+        "t08"
+      ],
+      "authors": [
+        "r04"
+      ],
+      "cites": [
+        "p03"
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "A Survey on Graph Neural Networks",
+      "type": "paper",
+      "year": 2020,
+      "venue": "v08",
+      "topics": [
+        "t01",
+        "t05",
+        "t06"
+      ],
+      "authors": [
+        "r23"
+      ],
+      "cites": [
+        "p07",
+        "p08"
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Deep Learning for AI",
+      "type": "paper",
+      "year": 2021,
+      "venue": "v10",
+      "topics": [
+        "t01",
+        "t03",
+        "t05",
+        "t07",
+        "t12",
+        "t13"
+      ],
+      "authors": [
+        "r01",
+        "r02",
+        "r03"
+      ],
+      "cites": [
+        "p13"
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "A Survey on Explainable AI",
+      "type": "paper",
+      "year": 2021,
+      "venue": "v08",
+      "topics": [
+        "t09",
+        "t13"
+      ],
+      "authors": [
+        "r32"
+      ],
+      "cites": [
+        "p16"
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "Foundation Models and the Future of AI",
+      "type": "paper",
+      "year": 2023,
+      "venue": "v10",
+      "topics": [
+        "t01",
+        "t05",
+        "t07",
+        "t13"
+      ],
+      "authors": [
+        "r01"
+      ],
+      "cites": [
+        "p06",
+        "p10"
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "Knowledge Graphs and Large Language Models",
+      "type": "paper",
+      "year": 2024,
+      "venue": "v08",
+      "topics": [
+        "t04",
+        "t05",
+        "t17"
+      ],
+      "authors": [
+        "r25",
+        "r28"
+      ],
+      "cites": [
+        "p12",
+        "p18"
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "Self-Supervised Learning: A Survey",
+      "type": "paper",
+      "year": 2022,
+      "venue": "v11",
+      "topics": [
+        "t01",
+        "t03"
+      ],
+      "authors": [
+        "r06"
+      ],
+      "cites": [
+        "p02"
+      ]
+    },
+    {
+      "id": "p33",
+      "name": "Graph Neural Networks for Knowledge Graphs",
+      "type": "paper",
+      "year": 2022,
+      "venue": "v08",
+      "topics": [
+        "t01",
+        "t05",
+        "t06",
+        "t17"
+      ],
+      "authors": [
+        "r23",
+        "r25"
+      ],
+      "cites": [
+        "p27"
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "AI Ethics: A Survey",
+      "type": "paper",
+      "year": 2021,
+      "venue": "v07",
+      "topics": [
+        "t08",
+        "t13",
+        "t18"
+      ],
+      "authors": [
+        "r11",
+        "r17"
+      ],
+      "cites": [
+        "p16"
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "Denoising Diffusion Implicit Models",
+      "type": "paper",
+      "year": 2021,
+      "venue": "v03",
+      "topics": [
+        "t03",
+        "t07"
+      ],
+      "authors": [
+        "r29"
+      ],
+      "cites": [
+        "p24"
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "A Survey on Trustworthy AI",
+      "type": "paper",
+      "year": 2020,
+      "venue": "v07",
+      "topics": [
+        "t09",
+        "t13"
+      ],
+      "authors": [
+        "r09",
+        "r32"
+      ],
+      "cites": [
+        "p16"
+      ]
+    }
+  ],
+  "triples": [
+    {
+      "head": "r01",
+      "relation": "affiliated_with",
+      "tail": "i07"
+    },
+    {
+      "head": "r01",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r01",
+      "relation": "research_area",
+      "tail": "t07"
+    },
+    {
+      "head": "r01",
+      "relation": "research_area",
+      "tail": "t05"
+    },
+    {
+      "head": "r01",
+      "relation": "won_award",
+      "tail": "a01"
+    },
+    {
+      "head": "r02",
+      "relation": "affiliated_with",
+      "tail": "i06"
+    },
+    {
+      "head": "r02",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r02",
+      "relation": "research_area",
+      "tail": "t12"
+    },
+    {
+      "head": "r02",
+      "relation": "won_award",
+      "tail": "a01"
+    },
+    {
+      "head": "r03",
+      "relation": "affiliated_with",
+      "tail": "i08"
+    },
+    {
+      "head": "r03",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r03",
+      "relation": "research_area",
+      "tail": "t03"
+    },
+    {
+      "head": "r03",
+      "relation": "won_award",
+      "tail": "a01"
+    },
+    {
+      "head": "r03",
+      "relation": "advised_by",
+      "tail": "r02"
+    },
+    {
+      "head": "r04",
+      "relation": "affiliated_with",
+      "tail": "i04"
+    },
+    {
+      "head": "r04",
+      "relation": "research_area",
+      "tail": "t03"
+    },
+    {
+      "head": "r04",
+      "relation": "research_area",
+      "tail": "t08"
+    },
+    {
+      "head": "r04",
+      "relation": "won_award",
+      "tail": "a04"
+    },
+    {
+      "head": "r05",
+      "relation": "affiliated_with",
+      "tail": "i04"
+    },
+    {
+      "head": "r05",
+      "relation": "research_area",
+      "tail": "t12"
+    },
+    {
+      "head": "r05",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r05",
+      "relation": "won_award",
+      "tail": "a05"
+    },
+    {
+      "head": "r06",
+      "relation": "affiliated_with",
+      "tail": "i09"
+    },
+    {
+      "head": "r06",
+      "relation": "research_area",
+      "tail": "t03"
+    },
+    {
+      "head": "r06",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r06",
+      "relation": "won_award",
+      "tail": "a06"
+    },
+    {
+      "head": "r06",
+      "relation": "advised_by",
+      "tail": "r07"
+    },
+    {
+      "head": "r07",
+      "relation": "affiliated_with",
+      "tail": "i09"
+    },
+    {
+      "head": "r07",
+      "relation": "research_area",
+      "tail": "t03"
+    },
+    {
+      "head": "r08",
+      "relation": "affiliated_with",
+      "tail": "i03"
+    },
+    {
+      "head": "r08",
+      "relation": "research_area",
+      "tail": "t12"
+    },
+    {
+      "head": "r08",
+      "relation": "research_area",
+      "tail": "t13"
+    },
+    {
+      "head": "r08",
+      "relation": "won_award",
+      "tail": "a07"
+    },
+    {
+      "head": "r09",
+      "relation": "affiliated_with",
+      "tail": "i01"
+    },
+    {
+      "head": "r09",
+      "relation": "research_area",
+      "tail": "t13"
+    },
+    {
+      "head": "r09",
+      "relation": "research_area",
+      "tail": "t09"
+    },
+    {
+      "head": "r09",
+      "relation": "won_award",
+      "tail": "a08"
+    },
+    {
+      "head": "r10",
+      "relation": "affiliated_with",
+      "tail": "i13"
+    },
+    {
+      "head": "r10",
+      "relation": "research_area",
+      "tail": "t11"
+    },
+    {
+      "head": "r10",
+      "relation": "research_area",
+      "tail": "t13"
+    },
+    {
+      "head": "r10",
+      "relation": "won_award",
+      "tail": "a02"
+    },
+    {
+      "head": "r11",
+      "relation": "affiliated_with",
+      "tail": "i12"
+    },
+    {
+      "head": "r11",
+      "relation": "research_area",
+      "tail": "t13"
+    },
+    {
+      "head": "r11",
+      "relation": "research_area",
+      "tail": "t18"
+    },
+    {
+      "head": "r12",
+      "relation": "affiliated_with",
+      "tail": "i04"
+    },
+    {
+      "head": "r12",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r12",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r12",
+      "relation": "won_award",
+      "tail": "a09"
+    },
+    {
+      "head": "r13",
+      "relation": "affiliated_with",
+      "tail": "i14"
+    },
+    {
+      "head": "r13",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r13",
+      "relation": "research_area",
+      "tail": "t07"
+    },
+    {
+      "head": "r13",
+      "relation": "advised_by",
+      "tail": "r02"
+    },
+    {
+      "head": "r14",
+      "relation": "affiliated_with",
+      "tail": "i11"
+    },
+    {
+      "head": "r14",
+      "relation": "research_area",
+      "tail": "t02"
+    },
+    {
+      "head": "r14",
+      "relation": "research_area",
+      "tail": "t13"
+    },
+    {
+      "head": "r15",
+      "relation": "affiliated_with",
+      "tail": "i15"
+    },
+    {
+      "head": "r15",
+      "relation": "research_area",
+      "tail": "t02"
+    },
+    {
+      "head": "r15",
+      "relation": "won_award",
+      "tail": "a03"
+    },
+    {
+      "head": "r16",
+      "relation": "affiliated_with",
+      "tail": "i16"
+    },
+    {
+      "head": "r16",
+      "relation": "research_area",
+      "tail": "t02"
+    },
+    {
+      "head": "r16",
+      "relation": "won_award",
+      "tail": "a03"
+    },
+    {
+      "head": "r17",
+      "relation": "affiliated_with",
+      "tail": "i08"
+    },
+    {
+      "head": "r17",
+      "relation": "research_area",
+      "tail": "t18"
+    },
+    {
+      "head": "r17",
+      "relation": "research_area",
+      "tail": "t08"
+    },
+    {
+      "head": "r17",
+      "relation": "won_award",
+      "tail": "a10"
+    },
+    {
+      "head": "r18",
+      "relation": "affiliated_with",
+      "tail": "i10"
+    },
+    {
+      "head": "r18",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r18",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r19",
+      "relation": "affiliated_with",
+      "tail": "i10"
+    },
+    {
+      "head": "r19",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r19",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r20",
+      "relation": "affiliated_with",
+      "tail": "i06"
+    },
+    {
+      "head": "r20",
+      "relation": "research_area",
+      "tail": "t03"
+    },
+    {
+      "head": "r20",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r20",
+      "relation": "advised_by",
+      "tail": "r02"
+    },
+    {
+      "head": "r21",
+      "relation": "affiliated_with",
+      "tail": "i07"
+    },
+    {
+      "head": "r21",
+      "relation": "research_area",
+      "tail": "t07"
+    },
+    {
+      "head": "r21",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r21",
+      "relation": "advised_by",
+      "tail": "r01"
+    },
+    {
+      "head": "r22",
+      "relation": "affiliated_with",
+      "tail": "i10"
+    },
+    {
+      "head": "r22",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r23",
+      "relation": "affiliated_with",
+      "tail": "i11"
+    },
+    {
+      "head": "r23",
+      "relation": "research_area",
+      "tail": "t06"
+    },
+    {
+      "head": "r23",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r24",
+      "relation": "affiliated_with",
+      "tail": "i07"
+    },
+    {
+      "head": "r24",
+      "relation": "research_area",
+      "tail": "t05"
+    },
+    {
+      "head": "r24",
+      "relation": "research_area",
+      "tail": "t17"
+    },
+    {
+      "head": "r24",
+      "relation": "advised_by",
+      "tail": "r01"
+    },
+    {
+      "head": "r25",
+      "relation": "affiliated_with",
+      "tail": "i01"
+    },
+    {
+      "head": "r25",
+      "relation": "research_area",
+      "tail": "t05"
+    },
+    {
+      "head": "r25",
+      "relation": "research_area",
+      "tail": "t17"
+    },
+    {
+      "head": "r25",
+      "relation": "advised_by",
+      "tail": "r09"
+    },
+    {
+      "head": "r26",
+      "relation": "affiliated_with",
+      "tail": "i14"
+    },
+    {
+      "head": "r26",
+      "relation": "research_area",
+      "tail": "t08"
+    },
+    {
+      "head": "r26",
+      "relation": "research_area",
+      "tail": "t03"
+    },
+    {
+      "head": "r27",
+      "relation": "affiliated_with",
+      "tail": "i10"
+    },
+    {
+      "head": "r27",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r27",
+      "relation": "research_area",
+      "tail": "t16"
+    },
+    {
+      "head": "r28",
+      "relation": "affiliated_with",
+      "tail": "i10"
+    },
+    {
+      "head": "r28",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r28",
+      "relation": "research_area",
+      "tail": "t05"
+    },
+    {
+      "head": "r29",
+      "relation": "affiliated_with",
+      "tail": "i12"
+    },
+    {
+      "head": "r29",
+      "relation": "research_area",
+      "tail": "t07"
+    },
+    {
+      "head": "r29",
+      "relation": "research_area",
+      "tail": "t03"
+    },
+    {
+      "head": "r30",
+      "relation": "affiliated_with",
+      "tail": "i07"
+    },
+    {
+      "head": "r30",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r30",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r30",
+      "relation": "advised_by",
+      "tail": "r01"
+    },
+    {
+      "head": "r31",
+      "relation": "affiliated_with",
+      "tail": "i11"
+    },
+    {
+      "head": "r31",
+      "relation": "research_area",
+      "tail": "t02"
+    },
+    {
+      "head": "r31",
+      "relation": "research_area",
+      "tail": "t01"
+    },
+    {
+      "head": "r32",
+      "relation": "affiliated_with",
+      "tail": "i05"
+    },
+    {
+      "head": "r32",
+      "relation": "research_area",
+      "tail": "t09"
+    },
+    {
+      "head": "r32",
+      "relation": "research_area",
+      "tail": "t13"
+    },
+    {
+      "head": "r33",
+      "relation": "affiliated_with",
+      "tail": "i02"
+    },
+    {
+      "head": "r33",
+      "relation": "research_area",
+      "tail": "t10"
+    },
+    {
+      "head": "r33",
+      "relation": "research_area",
+      "tail": "t12"
+    },
+    {
+      "head": "r34",
+      "relation": "affiliated_with",
+      "tail": "i01"
+    },
+    {
+      "head": "r34",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r34",
+      "relation": "research_area",
+      "tail": "t05"
+    },
+    {
+      "head": "r34",
+      "relation": "advised_by",
+      "tail": "r09"
+    },
+    {
+      "head": "r35",
+      "relation": "affiliated_with",
+      "tail": "i01"
+    },
+    {
+      "head": "r35",
+      "relation": "research_area",
+      "tail": "t04"
+    },
+    {
+      "head": "r35",
+      "relation": "research_area",
+      "tail": "t13"
+    },
+    {
+      "head": "r18",
+      "relation": "authored",
+      "tail": "p01"
+    },
+    {
+      "head": "r19",
+      "relation": "authored",
+      "tail": "p01"
+    },
+    {
+      "head": "r13",
+      "relation": "authored",
+      "tail": "p01"
+    },
+    {
+      "head": "p01",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p01",
+      "relation": "has_topic",
+      "tail": "t04"
+    },
+    {
+      "head": "p01",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "r06",
+      "relation": "authored",
+      "tail": "p02"
+    },
+    {
+      "head": "r07",
+      "relation": "authored",
+      "tail": "p02"
+    },
+    {
+      "head": "p02",
+      "relation": "published_in",
+      "tail": "v04"
+    },
+    {
+      "head": "p02",
+      "relation": "has_topic",
+      "tail": "t03"
+    },
+    {
+      "head": "p02",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p02",
+      "relation": "cites",
+      "tail": "p03"
+    },
+    {
+      "head": "r20",
+      "relation": "authored",
+      "tail": "p03"
+    },
+    {
+      "head": "r13",
+      "relation": "authored",
+      "tail": "p03"
+    },
+    {
+      "head": "r02",
+      "relation": "authored",
+      "tail": "p03"
+    },
+    {
+      "head": "p03",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p03",
+      "relation": "has_topic",
+      "tail": "t03"
+    },
+    {
+      "head": "p03",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "r21",
+      "relation": "authored",
+      "tail": "p04"
+    },
+    {
+      "head": "r01",
+      "relation": "authored",
+      "tail": "p04"
+    },
+    {
+      "head": "p04",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p04",
+      "relation": "has_topic",
+      "tail": "t07"
+    },
+    {
+      "head": "p04",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "r22",
+      "relation": "authored",
+      "tail": "p05"
+    },
+    {
+      "head": "r12",
+      "relation": "authored",
+      "tail": "p05"
+    },
+    {
+      "head": "p05",
+      "relation": "published_in",
+      "tail": "v06"
+    },
+    {
+      "head": "p05",
+      "relation": "has_topic",
+      "tail": "t04"
+    },
+    {
+      "head": "p05",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p05",
+      "relation": "cites",
+      "tail": "p01"
+    },
+    {
+      "head": "r13",
+      "relation": "authored",
+      "tail": "p06"
+    },
+    {
+      "head": "r26",
+      "relation": "authored",
+      "tail": "p06"
+    },
+    {
+      "head": "p06",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p06",
+      "relation": "has_topic",
+      "tail": "t04"
+    },
+    {
+      "head": "p06",
+      "relation": "has_topic",
+      "tail": "t07"
+    },
+    {
+      "head": "p06",
+      "relation": "cites",
+      "tail": "p05"
+    },
+    {
+      "head": "r23",
+      "relation": "authored",
+      "tail": "p07"
+    },
+    {
+      "head": "r01",
+      "relation": "authored",
+      "tail": "p07"
+    },
+    {
+      "head": "p07",
+      "relation": "published_in",
+      "tail": "v03"
+    },
+    {
+      "head": "p07",
+      "relation": "has_topic",
+      "tail": "t06"
+    },
+    {
+      "head": "p07",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p07",
+      "relation": "cites",
+      "tail": "p02"
+    },
+    {
+      "head": "r24",
+      "relation": "authored",
+      "tail": "p08"
+    },
+    {
+      "head": "r01",
+      "relation": "authored",
+      "tail": "p08"
+    },
+    {
+      "head": "p08",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p08",
+      "relation": "has_topic",
+      "tail": "t05"
+    },
+    {
+      "head": "p08",
+      "relation": "has_topic",
+      "tail": "t17"
+    },
+    {
+      "head": "r25",
+      "relation": "authored",
+      "tail": "p09"
+    },
+    {
+      "head": "p09",
+      "relation": "published_in",
+      "tail": "v07"
+    },
+    {
+      "head": "p09",
+      "relation": "has_topic",
+      "tail": "t05"
+    },
+    {
+      "head": "p09",
+      "relation": "has_topic",
+      "tail": "t17"
+    },
+    {
+      "head": "p09",
+      "relation": "cites",
+      "tail": "p08"
+    },
+    {
+      "head": "r26",
+      "relation": "authored",
+      "tail": "p10"
+    },
+    {
+      "head": "r13",
+      "relation": "authored",
+      "tail": "p10"
+    },
+    {
+      "head": "p10",
+      "relation": "published_in",
+      "tail": "v02"
+    },
+    {
+      "head": "p10",
+      "relation": "has_topic",
+      "tail": "t08"
+    },
+    {
+      "head": "p10",
+      "relation": "has_topic",
+      "tail": "t03"
+    },
+    {
+      "head": "p10",
+      "relation": "cites",
+      "tail": "p03"
+    },
+    {
+      "head": "r27",
+      "relation": "authored",
+      "tail": "p11"
+    },
+    {
+      "head": "p11",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p11",
+      "relation": "has_topic",
+      "tail": "t04"
+    },
+    {
+      "head": "p11",
+      "relation": "has_topic",
+      "tail": "t16"
+    },
+    {
+      "head": "p11",
+      "relation": "cites",
+      "tail": "p06"
+    },
+    {
+      "head": "r28",
+      "relation": "authored",
+      "tail": "p12"
+    },
+    {
+      "head": "p12",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p12",
+      "relation": "has_topic",
+      "tail": "t04"
+    },
+    {
+      "head": "p12",
+      "relation": "has_topic",
+      "tail": "t05"
+    },
+    {
+      "head": "p12",
+      "relation": "cites",
+      "tail": "p05"
+    },
+    {
+      "head": "r01",
+      "relation": "authored",
+      "tail": "p13"
+    },
+    {
+      "head": "r02",
+      "relation": "authored",
+      "tail": "p13"
+    },
+    {
+      "head": "r03",
+      "relation": "authored",
+      "tail": "p13"
+    },
+    {
+      "head": "p13",
+      "relation": "published_in",
+      "tail": "v10"
+    },
+    {
+      "head": "p13",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p13",
+      "relation": "has_topic",
+      "tail": "t12"
+    },
+    {
+      "head": "r14",
+      "relation": "authored",
+      "tail": "p14"
+    },
+    {
+      "head": "r31",
+      "relation": "authored",
+      "tail": "p14"
+    },
+    {
+      "head": "p14",
+      "relation": "published_in",
+      "tail": "v10"
+    },
+    {
+      "head": "p14",
+      "relation": "has_topic",
+      "tail": "t02"
+    },
+    {
+      "head": "p14",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p14",
+      "relation": "cites",
+      "tail": "p03"
+    },
+    {
+      "head": "r31",
+      "relation": "authored",
+      "tail": "p15"
+    },
+    {
+      "head": "r14",
+      "relation": "authored",
+      "tail": "p15"
+    },
+    {
+      "head": "p15",
+      "relation": "published_in",
+      "tail": "v10"
+    },
+    {
+      "head": "p15",
+      "relation": "has_topic",
+      "tail": "t02"
+    },
+    {
+      "head": "p15",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p15",
+      "relation": "cites",
+      "tail": "p03"
+    },
+    {
+      "head": "r32",
+      "relation": "authored",
+      "tail": "p16"
+    },
+    {
+      "head": "p16",
+      "relation": "published_in",
+      "tail": "v07"
+    },
+    {
+      "head": "p16",
+      "relation": "has_topic",
+      "tail": "t09"
+    },
+    {
+      "head": "p16",
+      "relation": "has_topic",
+      "tail": "t13"
+    },
+    {
+      "head": "p16",
+      "relation": "cites",
+      "tail": "p13"
+    },
+    {
+      "head": "r33",
+      "relation": "authored",
+      "tail": "p17"
+    },
+    {
+      "head": "p17",
+      "relation": "published_in",
+      "tail": "v12"
+    },
+    {
+      "head": "p17",
+      "relation": "has_topic",
+      "tail": "t10"
+    },
+    {
+      "head": "p17",
+      "relation": "has_topic",
+      "tail": "t12"
+    },
+    {
+      "head": "p17",
+      "relation": "cites",
+      "tail": "p13"
+    },
+    {
+      "head": "r25",
+      "relation": "authored",
+      "tail": "p18"
+    },
+    {
+      "head": "r34",
+      "relation": "authored",
+      "tail": "p18"
+    },
+    {
+      "head": "p18",
+      "relation": "published_in",
+      "tail": "v11"
+    },
+    {
+      "head": "p18",
+      "relation": "has_topic",
+      "tail": "t05"
+    },
+    {
+      "head": "p18",
+      "relation": "has_topic",
+      "tail": "t17"
+    },
+    {
+      "head": "p18",
+      "relation": "cites",
+      "tail": "p08"
+    },
+    {
+      "head": "p18",
+      "relation": "cites",
+      "tail": "p09"
+    },
+    {
+      "head": "r26",
+      "relation": "authored",
+      "tail": "p19"
+    },
+    {
+      "head": "p19",
+      "relation": "published_in",
+      "tail": "v05"
+    },
+    {
+      "head": "p19",
+      "relation": "has_topic",
+      "tail": "t03"
+    },
+    {
+      "head": "p19",
+      "relation": "has_topic",
+      "tail": "t08"
+    },
+    {
+      "head": "p19",
+      "relation": "cites",
+      "tail": "p10"
+    },
+    {
+      "head": "r29",
+      "relation": "authored",
+      "tail": "p20"
+    },
+    {
+      "head": "p20",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p20",
+      "relation": "has_topic",
+      "tail": "t07"
+    },
+    {
+      "head": "p20",
+      "relation": "has_topic",
+      "tail": "t03"
+    },
+    {
+      "head": "p20",
+      "relation": "cites",
+      "tail": "p04"
+    },
+    {
+      "head": "r30",
+      "relation": "authored",
+      "tail": "p21"
+    },
+    {
+      "head": "p21",
+      "relation": "published_in",
+      "tail": "v02"
+    },
+    {
+      "head": "p21",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p21",
+      "relation": "has_topic",
+      "tail": "t04"
+    },
+    {
+      "head": "p21",
+      "relation": "cites",
+      "tail": "p01"
+    },
+    {
+      "head": "r14",
+      "relation": "authored",
+      "tail": "p22"
+    },
+    {
+      "head": "r31",
+      "relation": "authored",
+      "tail": "p22"
+    },
+    {
+      "head": "p22",
+      "relation": "published_in",
+      "tail": "v13"
+    },
+    {
+      "head": "p22",
+      "relation": "has_topic",
+      "tail": "t02"
+    },
+    {
+      "head": "p22",
+      "relation": "has_topic",
+      "tail": "t13"
+    },
+    {
+      "head": "p22",
+      "relation": "cites",
+      "tail": "p14"
+    },
+    {
+      "head": "r31",
+      "relation": "authored",
+      "tail": "p23"
+    },
+    {
+      "head": "r14",
+      "relation": "authored",
+      "tail": "p23"
+    },
+    {
+      "head": "p23",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p23",
+      "relation": "has_topic",
+      "tail": "t02"
+    },
+    {
+      "head": "p23",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "r29",
+      "relation": "authored",
+      "tail": "p24"
+    },
+    {
+      "head": "p24",
+      "relation": "published_in",
+      "tail": "v01"
+    },
+    {
+      "head": "p24",
+      "relation": "has_topic",
+      "tail": "t07"
+    },
+    {
+      "head": "p24",
+      "relation": "has_topic",
+      "tail": "t03"
+    },
+    {
+      "head": "p24",
+      "relation": "cites",
+      "tail": "p04"
+    },
+    {
+      "head": "r30",
+      "relation": "authored",
+      "tail": "p25"
+    },
+    {
+      "head": "r01",
+      "relation": "authored",
+      "tail": "p25"
+    },
+    {
+      "head": "p25",
+      "relation": "published_in",
+      "tail": "v03"
+    },
+    {
+      "head": "p25",
+      "relation": "has_topic",
+      "tail": "t04"
+    },
+    {
+      "head": "p25",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "r04",
+      "relation": "authored",
+      "tail": "p26"
+    },
+    {
+      "head": "p26",
+      "relation": "published_in",
+      "tail": "v04"
+    },
+    {
+      "head": "p26",
+      "relation": "has_topic",
+      "tail": "t03"
+    },
+    {
+      "head": "p26",
+      "relation": "has_topic",
+      "tail": "t08"
+    },
+    {
+      "head": "p26",
+      "relation": "cites",
+      "tail": "p03"
+    },
+    {
+      "head": "r23",
+      "relation": "authored",
+      "tail": "p27"
+    },
+    {
+      "head": "p27",
+      "relation": "published_in",
+      "tail": "v08"
+    },
+    {
+      "head": "p27",
+      "relation": "has_topic",
+      "tail": "t06"
+    },
+    {
+      "head": "p27",
+      "relation": "has_topic",
+      "tail": "t05"
+    },
+    {
+      "head": "p27",
+      "relation": "cites",
+      "tail": "p07"
+    },
+    {
+      "head": "p27",
+      "relation": "cites",
+      "tail": "p08"
+    },
+    {
+      "head": "r01",
+      "relation": "authored",
+      "tail": "p28"
+    },
+    {
+      "head": "r02",
+      "relation": "authored",
+      "tail": "p28"
+    },
+    {
+      "head": "r03",
+      "relation": "authored",
+      "tail": "p28"
+    },
+    {
+      "head": "p28",
+      "relation": "published_in",
+      "tail": "v10"
+    },
+    {
+      "head": "p28",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p28",
+      "relation": "has_topic",
+      "tail": "t13"
+    },
+    {
+      "head": "p28",
+      "relation": "cites",
+      "tail": "p13"
+    },
+    {
+      "head": "r32",
+      "relation": "authored",
+      "tail": "p29"
+    },
+    {
+      "head": "p29",
+      "relation": "published_in",
+      "tail": "v08"
+    },
+    {
+      "head": "p29",
+      "relation": "has_topic",
+      "tail": "t09"
+    },
+    {
+      "head": "p29",
+      "relation": "has_topic",
+      "tail": "t13"
+    },
+    {
+      "head": "p29",
+      "relation": "cites",
+      "tail": "p16"
+    },
+    {
+      "head": "r01",
+      "relation": "authored",
+      "tail": "p30"
+    },
+    {
+      "head": "p30",
+      "relation": "published_in",
+      "tail": "v10"
+    },
+    {
+      "head": "p30",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p30",
+      "relation": "has_topic",
+      "tail": "t13"
+    },
+    {
+      "head": "p30",
+      "relation": "cites",
+      "tail": "p06"
+    },
+    {
+      "head": "p30",
+      "relation": "cites",
+      "tail": "p10"
+    },
+    {
+      "head": "r25",
+      "relation": "authored",
+      "tail": "p31"
+    },
+    {
+      "head": "r28",
+      "relation": "authored",
+      "tail": "p31"
+    },
+    {
+      "head": "p31",
+      "relation": "published_in",
+      "tail": "v08"
+    },
+    {
+      "head": "p31",
+      "relation": "has_topic",
+      "tail": "t05"
+    },
+    {
+      "head": "p31",
+      "relation": "has_topic",
+      "tail": "t04"
+    },
+    {
+      "head": "p31",
+      "relation": "cites",
+      "tail": "p12"
+    },
+    {
+      "head": "p31",
+      "relation": "cites",
+      "tail": "p18"
+    },
+    {
+      "head": "r06",
+      "relation": "authored",
+      "tail": "p32"
+    },
+    {
+      "head": "p32",
+      "relation": "published_in",
+      "tail": "v11"
+    },
+    {
+      "head": "p32",
+      "relation": "has_topic",
+      "tail": "t01"
+    },
+    {
+      "head": "p32",
+      "relation": "has_topic",
+      "tail": "t03"
+    },
+    {
+      "head": "p32",
+      "relation": "cites",
+      "tail": "p02"
+    },
+    {
+      "head": "r23",
+      "relation": "authored",
+      "tail": "p33"
+    },
+    {
+      "head": "r25",
+      "relation": "authored",
+      "tail": "p33"
+    },
+    {
+      "head": "p33",
+      "relation": "published_in",
+      "tail": "v08"
+    },
+    {
+      "head": "p33",
+      "relation": "has_topic",
+      "tail": "t06"
+    },
+    {
+      "head": "p33",
+      "relation": "has_topic",
+      "tail": "t05"
+    },
+    {
+      "head": "p33",
+      "relation": "cites",
+      "tail": "p27"
+    },
+    {
+      "head": "r11",
+      "relation": "authored",
+      "tail": "p34"
+    },
+    {
+      "head": "r17",
+      "relation": "authored",
+      "tail": "p34"
+    },
+    {
+      "head": "p34",
+      "relation": "published_in",
+      "tail": "v07"
+    },
+    {
+      "head": "p34",
+      "relation": "has_topic",
+      "tail": "t18"
+    },
+    {
+      "head": "p34",
+      "relation": "has_topic",
+      "tail": "t13"
+    },
+    {
+      "head": "p34",
+      "relation": "cites",
+      "tail": "p16"
+    },
+    {
+      "head": "r29",
+      "relation": "authored",
+      "tail": "p35"
+    },
+    {
+      "head": "p35",
+      "relation": "published_in",
+      "tail": "v03"
+    },
+    {
+      "head": "p35",
+      "relation": "has_topic",
+      "tail": "t07"
+    },
+    {
+      "head": "p35",
+      "relation": "cites",
+      "tail": "p24"
+    },
+    {
+      "head": "r09",
+      "relation": "authored",
+      "tail": "p36"
+    },
+    {
+      "head": "r32",
+      "relation": "authored",
+      "tail": "p36"
+    },
+    {
+      "head": "p36",
+      "relation": "published_in",
+      "tail": "v07"
+    },
+    {
+      "head": "p36",
+      "relation": "has_topic",
+      "tail": "t13"
+    },
+    {
+      "head": "p36",
+      "relation": "has_topic",
+      "tail": "t09"
+    },
+    {
+      "head": "p36",
+      "relation": "cites",
+      "tail": "p16"
+    },
+    {
+      "head": "i01",
+      "relation": "located_in",
+      "tail": "c01"
+    },
+    {
+      "head": "i02",
+      "relation": "located_in",
+      "tail": "c01"
+    },
+    {
+      "head": "i03",
+      "relation": "located_in",
+      "tail": "c02"
+    },
+    {
+      "head": "i04",
+      "relation": "located_in",
+      "tail": "c03"
+    },
+    {
+      "head": "i05",
+      "relation": "located_in",
+      "tail": "c04"
+    },
+    {
+      "head": "i06",
+      "relation": "located_in",
+      "tail": "c05"
+    },
+    {
+      "head": "i07",
+      "relation": "located_in",
+      "tail": "c06"
+    },
+    {
+      "head": "i08",
+      "relation": "located_in",
+      "tail": "c07"
+    },
+    {
+      "head": "i09",
+      "relation": "located_in",
+      "tail": "c01"
+    },
+    {
+      "head": "i10",
+      "relation": "located_in",
+      "tail": "c08"
+    },
+    {
+      "head": "i11",
+      "relation": "located_in",
+      "tail": "c09"
+    },
+    {
+      "head": "i12",
+      "relation": "located_in",
+      "tail": "c10"
+    },
+    {
+      "head": "i13",
+      "relation": "located_in",
+      "tail": "c11"
+    },
+    {
+      "head": "i14",
+      "relation": "located_in",
+      "tail": "c12"
+    },
+    {
+      "head": "i15",
+      "relation": "located_in",
+      "tail": "c13"
+    },
+    {
+      "head": "i16",
+      "relation": "located_in",
+      "tail": "c14"
+    },
+    {
+      "head": "c01",
+      "relation": "located_in",
+      "tail": "y01"
+    },
+    {
+      "head": "c02",
+      "relation": "located_in",
+      "tail": "y01"
+    },
+    {
+      "head": "c03",
+      "relation": "located_in",
+      "tail": "y02"
+    },
+    {
+      "head": "c04",
+      "relation": "located_in",
+      "tail": "y02"
+    },
+    {
+      "head": "c05",
+      "relation": "located_in",
+      "tail": "y03"
+    },
+    {
+      "head": "c06",
+      "relation": "located_in",
+      "tail": "y03"
+    },
+    {
+      "head": "c07",
+      "relation": "located_in",
+      "tail": "y02"
+    },
+    {
+      "head": "c08",
+      "relation": "located_in",
+      "tail": "y02"
+    },
+    {
+      "head": "c09",
+      "relation": "located_in",
+      "tail": "y04"
+    },
+    {
+      "head": "c10",
+      "relation": "located_in",
+      "tail": "y02"
+    },
+    {
+      "head": "c11",
+      "relation": "located_in",
+      "tail": "y02"
+    },
+    {
+      "head": "c12",
+      "relation": "located_in",
+      "tail": "y02"
+    },
+    {
+      "head": "c13",
+      "relation": "located_in",
+      "tail": "y03"
+    },
+    {
+      "head": "c14",
+      "relation": "located_in",
+      "tail": "y02"
+    },
+    {
+      "head": "v01",
+      "relation": "has_field",
+      "tail": "t12"
+    },
+    {
+      "head": "v02",
+      "relation": "has_field",
+      "tail": "t12"
+    },
+    {
+      "head": "v03",
+      "relation": "has_field",
+      "tail": "t12"
+    },
+    {
+      "head": "v04",
+      "relation": "has_field",
+      "tail": "t03"
+    },
+    {
+      "head": "v05",
+      "relation": "has_field",
+      "tail": "t03"
+    },
+    {
+      "head": "v06",
+      "relation": "has_field",
+      "tail": "t04"
+    },
+    {
+      "head": "v07",
+      "relation": "has_field",
+      "tail": "t13"
+    },
+    {
+      "head": "v08",
+      "relation": "has_field",
+      "tail": "t13"
+    },
+    {
+      "head": "v09",
+      "relation": "has_field",
+      "tail": "t14"
+    },
+    {
+      "head": "v10",
+      "relation": "has_field",
+      "tail": "t15"
+    },
+    {
+      "head": "v11",
+      "relation": "has_field",
+      "tail": "t03"
+    },
+    {
+      "head": "v12",
+      "relation": "has_field",
+      "tail": "t12"
+    },
+    {
+      "head": "v13",
+      "relation": "has_field",
+      "tail": "t15"
+    },
+    {
+      "head": "v14",
+      "relation": "has_field",
+      "tail": "t13"
+    }
+  ]
+}

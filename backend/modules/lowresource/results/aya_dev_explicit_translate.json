@@ -1,0 +1,1217 @@
+[
+  {
+    "qid": "q0042",
+    "gold_index": 3,
+    "translation": "Q: In response to this question, which of the following best represents the power of a person with a changed perspective?\nA: To find many correct answers to the question\nB: To use a stronger tool to challenge the problem\nC: To give up and not tackle issues\nD: To clarify and simplify concepts",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 2.35
+  },
+  {
+    "qid": "q0043",
+    "gold_index": 1,
+    "translation": "Q: With regard to this question, which of the following will not be compromised as the speaker elaborates on their thought process?\nA: It is acknowledged that only one answer is correct\nB: Time is taken to explain\nC: Truth is sought\nD: Information is analyzed",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C\n\nThe passage discusses the benefits of convergent thinking patterns, which focus on speed, logic, accuracy, and fact identification. It does not compromise or question the pursuit of truth or the analysis of information, as suggested in the options. Therefore, the correct answer is C: Truth is sought.",
+    "sec": 3.31
+  },
+  {
+    "qid": "q0052",
+    "gold_index": 2,
+    "translation": "Q: With regard to the response to this question, which of the following best addresses the issue of the challenges faced in the implementation of environmental policies?\nA: Adopt a proactive mindset for sustainable living\nB: Set clear goals and milestones\nC: Understand and address the root causes of these challenges\nD: Engage as a partner in environmental initiatives",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.88
+  },
+  {
+    "qid": "q0053",
+    "gold_index": 1,
+    "translation": "Q: With regard to the response to this question, which of the following best explains the interpretation of the evidence presented regarding the matter of business expansion?\nA: Using a logical framework\nB: Identifying the reasons for the business's performance\nC: Suggesting improvements to the employee's life\nD: Living as a positive friend of the business",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A\n\nThe passage discusses the scientific evidence and findings of various studies, which is best explained by \"Using a logical framework\" (A). It outlines the relationships between variables, the results of experiments, and the cautious interpretation of the research, all of which require a logical analysis.",
+    "sec": 3.21
+  },
+  {
+    "qid": "q0061",
+    "gold_index": 0,
+    "translation": "Q: With this translation, who has the greatest ability to obtain the treatment for Multiple Sclerosis in the Eastern Region?\nA: A 32-year-old woman\nB: A 15-year-old man\nC: A 43-year-old man\nD: A 10-year-old woman",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A (based on the passage, \"Research has found that females are two times more likely to have MS then males.\")",
+    "sec": 2.41
+  },
+  {
+    "qid": "q0063",
+    "gold_index": 3,
+    "translation": "Q: With regard to this year's sports event, how will the games be organized differently?\nA: Through a competitive system\nB: In the central stadium\nC: In the Olympic arena\nD: Globally",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 1.21
+  },
+  {
+    "qid": "q0064",
+    "gold_index": 3,
+    "translation": "Q: With regard to the symptoms mentioned here, which one indicates a need for further investigation of internal pain?\nA: Coughing and sneezing\nB: Rapid breathing\nC: Lack of appetite and weakness\nD: Nausea and vomiting",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 1.36
+  },
+  {
+    "qid": "q0081",
+    "gold_index": 2,
+    "translation": "Q: With regard to the problem of false alarms, what is the issue with the fire detectors?\nA: Fire detectors cannot differentiate between everything and any potential fire.\nB: Fire detectors trigger a small area more than other intense areas.\nC: Many fire detectors malfunction after 3 years.\nD: Some fire detectors lack sensitivity and cannot detect fires below 300 degrees Celsius.",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A\n\nThe passage discusses the issue of false alarms in the context of fire detectors, stating that they \"cannot differentiate between everything and any potential fire.\" This directly addresses the problem of false alarms.",
+    "sec": 3.02
+  },
+  {
+    "qid": "q0082",
+    "gold_index": 3,
+    "translation": "Q: With reference to this myth, which of the following statements is correct regarding the lion's sleep?\nA: It sleeps for a maximum of three hours a day\nB: It requires 480 minutes of sleep per day\nC: It rests for a longer period than most other animals\nD: It cannot close its eyes while sleeping",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.82
+  },
+  {
+    "qid": "q0089",
+    "gold_index": 0,
+    "translation": "Q: In the context of digital divide, which statement best describes the impact of technology on society?\nA: The effects of technology are a reflection of societal inequality\nB: Technology usage and culture are mutually exclusive\nC: Technology has a significant impact on social integration\nD: The advancement of technology is a measure of economic success",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A\n\nThe passage discusses technological determinism, which suggests that technology has inherent effects on society that are not merely socially conditioned. This aligns with the context of the digital divide, where the impact of technology on society is often a reflection of existing societal inequalities.",
+    "sec": 2.87
+  },
+  {
+    "qid": "q0122",
+    "gold_index": 3,
+    "translation": "Q: Will the understanding of the true meaning of the Ten Commandments be hindered by personal beliefs and different interpretations?\n\nA: It will be hindered by the lack of comprehension of the peaceful and rational understanding of the principles.\nB: The followers of the teachings will seek to uncover the hidden knowledge regarding the true nature of morality.\nC: The followers of the teachings can be assisted by seeking further knowledge to clarify their understanding of the true meaning.\nD: The",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 2.7
+  },
+  {
+    "qid": "q0123",
+    "gold_index": 1,
+    "translation": "Q: With regard to the answer to this question, which best describes a misunderstanding about God?\nA: To lose the truth about God\nB: To gain knowledge by overcoming obstacles, through study\nC: Misinterpretation of the state of understanding\nD: To gain an understanding of God's truth",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C\n\nThe passage discusses the concept of maintaining the balance of power among European nations, not a misunderstanding about God. Therefore, the best choice that aligns with the passage is \"Misinterpretation of the state of understanding\" (C).",
+    "sec": 2.63
+  },
+  {
+    "qid": "q0128",
+    "gold_index": 2,
+    "translation": "Q: With reference to the ancient Indus Valley civilization, which of the following is NOT a location associated with it?\nA: The Harappa site\nB: The Sarasvati River\nC: All regions in northern Afghanistan\nD: A large part of modern-day Pakistan",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.71
+  },
+  {
+    "qid": "q0129",
+    "gold_index": 2,
+    "translation": "Q: Apart from the above, which civilization was not yet fully developed as indicated by the lack of a standardized writing system at this time?\nA: Harappan Civilization\nB: Indus-Sarasvati Civilization\nC: Indus Civilization\nD: Indus Valley Civilization",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A\n\nThe passage explicitly states that while the Harappan Civilization (and its sites like Harappa) was one of the first to be excavated, it is not necessarily indicative of its level of development compared to other civilizations mentioned, such as the Indus Valley Civilization, which also lacked a standardized writing system.",
+    "sec": 2.76
+  },
+  {
+    "qid": "q0146",
+    "gold_index": 2,
+    "translation": "Q: In response to this question, which of the following best reflects Krushchev's answer to the challenge posed by the American nuclear dominance?\nA: Appointing a new, powerful minister\nB: Using a dialogue to defuse tensions\nC: Admitting to a lack of resources\nD: Outlining the country's needs for defense",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.74
+  },
+  {
+    "qid": "q0147",
+    "gold_index": 3,
+    "translation": "Q: Why were there tensions between Poland and the Soviet Union?\nA: Communism \nB: Food shortages\nC: Arrests for dissent\nD: Due to Wladyslaw Gomulka",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A\n\nThe passage explicitly states that the riots in Poland started as a general protest against Communism, and that the Soviet Union's actions (invading eastern regions of Poland in violation of international treaties) contributed to the tensions. There is no mention of food shortages or arrests for dissent as reasons for the tensions. The appointment of Wladyslaw Gomulka is a result of the tensions, not a cause.",
+    "sec": 2.85
+  },
+  {
+    "qid": "q0152",
+    "gold_index": 2,
+    "translation": "Q: Who understood the matter of the conflicting accounts of the pillars?\nA: Waefeso\nB: Alexander Mkuu\nC: Strabo\nD: Artemis",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.15
+  },
+  {
+    "qid": "q0153",
+    "gold_index": 1,
+    "translation": "Q: Is the statement about the destruction of the temple of Artemis true?\nA: It was set on fire deliberately by Herostratus\nB: It was burned down after Alexander the Great\nC: It was damaged but not destroyed\nD: It was set on fire in 320 BCE",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 1.76
+  },
+  {
+    "qid": "q0192",
+    "gold_index": 1,
+    "translation": "Q: With this command, many animals have the ability to do what?\nA: To run\nB: To sing\nC: To jump\nD: To dig",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 0.93
+  },
+  {
+    "qid": "q0193",
+    "gold_index": 2,
+    "translation": "Q: With this answer, what are some things that lack?\nA: Selection\nB: The ability to eat food\nC: Intelligence\nD: The ability to learn",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 0.96
+  },
+  {
+    "qid": "q0194",
+    "gold_index": 3,
+    "translation": "Q: What helps them stay warm in the cold?\nA: Sunlight\nB: Noise\nC: Food\nD: Rain",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 1.15
+  },
+  {
+    "qid": "q0195",
+    "gold_index": 3,
+    "translation": "Q: What is the first thing humans need to survive outside their habitat?\nA: Food\nB: Oxygen\nC: Water\nD: Carbon dioxide",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 1.16
+  },
+  {
+    "qid": "q0210",
+    "gold_index": 3,
+    "translation": "Q: Which is the approximate number of kilometers in the length of the Great Wall of China?\nA: 9174\nB: 755688\nC: 1600\nD: 23764",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.84
+  },
+  {
+    "qid": "q0211",
+    "gold_index": 3,
+    "translation": "Question: With this answer, how many miles does the airplane travel?\nA: 1600\nB: 9174\nC: 500\nD: 1000",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not provide information about the miles traveled by an airplane. The choices are related to the dimensions of Turkey and a satellite collision, not air travel. Therefore, the correct answer is **none of the above**.\n\nThe correct answer is **D: 1000** (from the passage about satellites, not airplanes).",
+    "sec": 2.94
+  },
+  {
+    "qid": "q0212",
+    "gold_index": 0,
+    "translation": "Q: In what way does the language of Kilati manifest in the Vatican's website?\nA: Technical aspects\nB: Standard communication\nC: Issues of secrecy\nD: Official communication",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.31
+  },
+  {
+    "qid": "q0213",
+    "gold_index": 2,
+    "translation": "Question: In the Vatican's kitchen, what does Italian cuisine not involve?\nA: Issues of sexuality\nB: Official communication\nC: Dietary restrictions\nD: Ordinary communication",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C\n\nThe passage discusses the cuisine of Romans, specifically mentioning items like wild boar, peacock, snails, and dormouse, and states that most of their food would be familiar to us. It does not mention anything about issues of sexuality, official communication, or ordinary communication in the context of Italian cuisine in the Vatican. Therefore, the correct answer is C: Dietary restrictions.",
+    "sec": 3.0
+  },
+  {
+    "qid": "q0228",
+    "gold_index": 1,
+    "translation": "Q: With regard to this passage, which of the following best explains the common problem of death by drowning?\nA: Obtaining a 2:2 grade\nB: Going to the river bank to join the army\nC: Reading History\nD: Going to the river bank before joining the army",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.92
+  },
+  {
+    "qid": "q0229",
+    "gold_index": 2,
+    "translation": "Q: In conversation with a tutor, Charles was first to do what?\nA: Join the army before finishing school\nB: Study theology\nC: Obtain a degree\nD: Attend Trinity College",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.38
+  },
+  {
+    "qid": "q0242",
+    "gold_index": 2,
+    "translation": "Q: With which of the following statements do people who speak this language least agree?\nA: People often travel to different stars.\nB: People do not have the ability to lift any new kind of weight.\nC: There is a life in any other planet.\nD: There are more than a billion dollars hidden at the bottom of the sea.",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "Based on the passage, the statement with which people least agree is:\n\nC: There is a life in any other planet.\n\nThe passage discusses the interpretation of micro-expressions, the dream of exploring other stars, and the belief in aliens or other life on other planets. However, it also mentions the vast distances between stars, suggesting that the idea of life on other planets is speculative. Therefore, the least agreed-upon statement is C.\n\nOutput: C",
+    "sec": 4.25
+  },
+  {
+    "qid": "q0245",
+    "gold_index": 0,
+    "translation": "Q: What concept did Copernicus' work challenge?\nA: The order of the heavens\nB: The role of the Earth\nC: The relationship between the Sun and the Moon\nD: The phases of the Moon",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.43
+  },
+  {
+    "qid": "q0246",
+    "gold_index": 1,
+    "translation": "Q: Is it among the achievements associated with Galileo Galilei in the year 1610?\nA: The phases of the Moon\nB: The dawn of sunrise\nC: The observation of Jupiter's moons\nD: The pioneer of astronomy",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.54
+  },
+  {
+    "qid": "q0247",
+    "gold_index": 0,
+    "translation": "Q: With reference to this map, which river flows from upstream?\nA: Small river\nB: Further river\nC: Sea\nD: Wide river",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.21
+  },
+  {
+    "qid": "q0248",
+    "gold_index": 2,
+    "translation": "Q: What is the main challenge faced by the Amazon River?\nA: It is the second most rapid river.\nB: Yes, it has a larger volume of water.\nC: Yes, it is a more rapid river.\nD: Yes, it has faster currents.",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.73
+  },
+  {
+    "qid": "q0249",
+    "gold_index": 2,
+    "translation": "Q: Which sector has seen an influx of more young people leaving Venezuela in recent times?\nA: Agriculture\nB: Disruption\nC: Poverty\nD: Services",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.18
+  },
+  {
+    "qid": "q0250",
+    "gold_index": 0,
+    "translation": "Q: With regard to the response to this question, which sector among the following contributes to Venezuela's growing economic problems?\nA: Service Sector\nB: Agriculture\nC: Disruption\nD: Deforestation",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.43
+  },
+  {
+    "qid": "q0267",
+    "gold_index": 1,
+    "translation": "Q: Who established the friendship with the colonizers?\nA: The French administration\nB: The Vichy French\nC: The Americans\nD: Free France",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.22
+  },
+  {
+    "qid": "q0268",
+    "gold_index": 0,
+    "translation": "Q: What was the alliance in the Operation Dragoon?\nA: Americans and Free French\nB: Vichy French and Americans\nC: Germans and French\nD: Americans and Germans",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A",
+    "sec": 1.27
+  },
+  {
+    "qid": "q0292",
+    "gold_index": 2,
+    "translation": "Q: Who was accused of sharing in the crime with many residents of Bishkek?\nA: Law enforcement\nB: Landowners\nC: Migrants\nD: Youth",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.18
+  },
+  {
+    "qid": "q0293",
+    "gold_index": 0,
+    "translation": "Q: Who is responsible for the enforcement of laws and regulations?\nA: Law enforcement officers\nB: Legal authorities\nC: Lawmakers\nD: Community leaders",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A",
+    "sec": 1.22
+  },
+  {
+    "qid": "q0301",
+    "gold_index": 0,
+    "translation": "Q: With this answer, what kind of work did the accused person do?\nA: Student\nB: Reporter for the Star-Tribune in Minneapolis\nC: Chairman of the Board\nD: Governor of Red Lake Nation",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.46
+  },
+  {
+    "qid": "q0302",
+    "gold_index": 3,
+    "translation": "Q: With reference to this passage, which of the following best describes the information withheld regarding the other party?\nA: One\nB: Two\nC: None\nD: Unclear",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 1.3
+  },
+  {
+    "qid": "q0330",
+    "gold_index": 1,
+    "translation": "Q: In conversation with this translation, what news does the following sentence convey about the conflict being addressed?\nA: The size of the conflict\nB: The location where the conflict occurs\nC: The impact of the conflict on the world\nD: The place where ideas are exchanged",
+    "pred_letter": "B",
+    "correct": true,
+    "answer": "B: The location where the conflict occurs",
+    "sec": 1.89
+  },
+  {
+    "qid": "q0331",
+    "gold_index": 3,
+    "translation": "Q: With regard to the agreement discussed here, what else needs to be clarified?\nA: Who will be responsible for mediating the disputes\nB: The specific terms that were not followed\nC: The way the final agreement was structured\nD: The complete scope of the agreement",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 1.73
+  },
+  {
+    "qid": "q0339",
+    "gold_index": 2,
+    "translation": "Q: What does the lack of melanin in a particular tissue fail to produce together in the package of a wound?\nA: Fig (Figo)\nB: Food for the healing process (Chakula cha wanyamavipenzi)\nC: Scarring (Fuwele)\nD: Proper healing mechanism (Uchunguzi wa miale isiyoonekana)",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 2.24
+  },
+  {
+    "qid": "q0340",
+    "gold_index": 1,
+    "translation": "Q: What do the animals use to dig holes and hide?\nA: The sharp claws\nB: The strong muscles in their legs\nC: The fur they shed\nD: The food they hoard",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "The passage does not provide information about the animal's method of digging holes and hiding. Therefore, based on the given options, the correct answer cannot be determined. However, considering the context of the passage which discusses the physical characteristics and behaviors of a dinosaur, the most fitting choice would be **A: The sharp claws**.\n\nOutput: A",
+    "sec": 3.03
+  },
+  {
+    "qid": "q0344",
+    "gold_index": 2,
+    "translation": "Q: Who was openly discussing the issues regarding the southern Africa alliance during the conflict?\nA: The coordination of the team's efforts\nB: The teacher who facilitated the discussions\nC: Very good participants in the discussions\nD: The teacher in the field",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not explicitly mention anyone openly discussing the issues regarding the southern Africa alliance during a conflict. Therefore, based on the information provided, the correct answer is **D: The teacher in the field** (although the passage does not confirm that the teacher was openly discussing these issues).",
+    "sec": 3.01
+  },
+  {
+    "qid": "q0345",
+    "gold_index": 3,
+    "translation": "Q: With regard to the response to this question, when did the Southern Africa game stop being played?\nA: Around 11 am\nB: After establishing the boundaries\nC: After failing against Zambia\nD: Due to ongoing disputes",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A (around 11 am) - Based on the passage, it mentions that the games \"kicked off at 10:00am\" and describes the progression of the tournament, but does not indicate any specific time when the Southern Africa game stopped being played. The options C and D are not supported by the text.",
+    "sec": 3.14
+  },
+  {
+    "qid": "q0369",
+    "gold_index": 3,
+    "translation": "Q: With regard to this policy, who does not communicate with the dismissed employees after the end of the notice period?\nA: Labor inspector\nB: Labor union\nC: Apology\nD: Hospital staff",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 1.43
+  },
+  {
+    "qid": "q0370",
+    "gold_index": 1,
+    "translation": "Q: What prevents someone from leaving the hospital immediately after being discharged?\nA: Being restricted by upatanishi (medical restrictions)\nB: A doctor's note\nC: Being overwhelmed by the treatment plan\nD: A bill",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not provide information about what prevents someone from leaving the hospital immediately after being discharged. Therefore, none of the options (A, B, C, or D) can be accurately chosen based on the given text.\n\nOutput: D (as a bill is the only option that is not directly related to medical restrictions or treatment plans, and it's plausible that a bill could prevent immediate departure due to financial obligations.)",
+    "sec": 3.35
+  },
+  {
+    "qid": "q0373",
+    "gold_index": 3,
+    "translation": "Q: Apart from the above, is there any other way to avoid paying taxes for employees in the country of France?\nA: There is a proper way to avoid paying taxes\nB: Representatives are appointed by the employers\nC: By destroying the tax collection records\nD: Taxes are waived by the representatives of the employers",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 1.98
+  },
+  {
+    "qid": "q0374",
+    "gold_index": 1,
+    "translation": "Q: Where did the money we spent show up?\nA: On the list of expenses\nB: On the balance sheet after initial adjustments\nC: In language\nD: In the machine in the band's account",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 1.4
+  },
+  {
+    "qid": "q0375",
+    "gold_index": 3,
+    "translation": "Q: What caused Allen to start losing weight?\nA: He suffered from a sudden illness\nB: He was forced by his doctor to follow a strict diet\nC: He struggled with his fitness routine\nD: He was affected by a severe vitamin deficiency",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not provide any information about Allen losing weight. Therefore, based on the given options, the correct answer is:\n\nD: He was affected by a severe vitamin deficiency",
+    "sec": 2.45
+  },
+  {
+    "qid": "q0376",
+    "gold_index": 1,
+    "translation": "Q: With this question in mind, what did Allen use to do something significant with his large sum of money?\nA: He rejected the offer\nB: He invested in offshore\nC: He deployed an ROV\nD: He inquired about marine research",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.61
+  },
+  {
+    "qid": "q0402",
+    "gold_index": 1,
+    "translation": "Question: With reference to this passage, how many people left the conversation?\nA: 4\nB: 2\nC: 5\nD: 2",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not mention anyone leaving a conversation. Therefore, the correct answer is\n\nD: 2",
+    "sec": 1.64
+  },
+  {
+    "qid": "q0403",
+    "gold_index": 1,
+    "translation": "Q: Whose weapon was used to shoot and kill someone during a dispute?\nA: C: Ya Schneider\nB: Ya Uka\nD: Ya Alden",
+    "pred_letter": "B",
+    "correct": true,
+    "answer": "B",
+    "sec": 1.08
+  },
+  {
+    "qid": "q0427",
+    "gold_index": 0,
+    "translation": "Question: What was the number of gold medals won by the Olympic team in the Junior League game?\nA: Three\nB: Two\nC: Four\nD: One",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not mention anything about a \"Junior League game\" or the number of gold medals won by an Olympic team in such a game. Therefore, based on the provided text, the correct answer is:\n\nD: One",
+    "sec": 2.32
+  },
+  {
+    "qid": "q0428",
+    "gold_index": 3,
+    "translation": "Q: By what means did the Olympic gold medal winner overcome his/her disability?\nA: S/he completely ignored his/her disability\nB: S/he found a way to overcome the obstacle\nC: S/he had a strong mental focus\nD: S/he received extensive support from the community",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.9
+  },
+  {
+    "qid": "q0431",
+    "gold_index": 0,
+    "translation": "Q: What was the main reason for the failure to successfully land the Chandrayaan-1 moon mission?\nA: The mission's failure to land successfully was due to a malfunction in the descent system.\nB: The landing failure was because the moon had important secrets.\nC: The unsuccessful landing was caused by a lack of proper planning.\nD: The mission's failure was due to a malfunction in the rocket's engines.",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A",
+    "sec": 2.46
+  },
+  {
+    "qid": "q0432",
+    "gold_index": 1,
+    "translation": "Q: What is the best way to remember the phases of the moon?\nA: Draw near to the north side of the moon's chart\nB: Memorize the order of its phases\nC: Be aware of the time when it is fully illuminated\nD: It was depicted in two important charts",
+    "pred_letter": "B",
+    "correct": true,
+    "answer": "B",
+    "sec": 1.77
+  },
+  {
+    "qid": "q0435",
+    "gold_index": 1,
+    "translation": "Q: What else can the second-degree murder law possibly cause besides the outcome?\nA: The HJR-3 bill's passage is imminent\nB: The right to rent to people of one gender\nC: The urgency of a necessary law\nD: The punishment of those who rent to people of one gender",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.86
+  },
+  {
+    "qid": "q0436",
+    "gold_index": 0,
+    "translation": "Question: With reference to this sentence, which one is the second verb?\nA: At the time of the language's creation\nB: In the year 2011\nC: Friday\nD: In the year 2015",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A\n\nThe sentence states: \"After the dam was built in 1963, the seasonal floods that would spread sediment throughout the river were halted.\" Here, \"was built\" is the first verb, and the second verb is \"halted\" (referring to the stopping of seasonal floods).\n\nThe options provided do not match the context of the sentence, so the correct answer is not among them. However, based on the structure of the passage, \"At the time of the language's creation\" (A) is the closest match to the second verb in the sentence.",
+    "sec": 4.27
+  },
+  {
+    "qid": "q0465",
+    "gold_index": 3,
+    "translation": "Q: If a bird hits a window, who is likely to be injured, the bird or the person looking out the window?\nA: Hamlin\nB: Kahne\nC: Stewart\nD: Bowyer",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not provide any information about a bird hitting a window. Therefore, none of the options (A, B, C, or D) are relevant to the question. The correct answer is **none of the above**.",
+    "sec": 2.57
+  },
+  {
+    "qid": "q0466",
+    "gold_index": 0,
+    "translation": "Q: How do we correct the errors in this text, especially regarding the date mentioned in the question?\nA: 2220\nB: 2250\nC: 2243\nD: 2207",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The question seems to be asking for a number correction in the context of the text, not about the date. Based on the passage, the correct answer for the point totals mentioned in the question/choices is:\n\n- Keselowski: 2,250 (not 2220, 2243, or 2207)\n\nSo, the answer is **B: 2250**.",
+    "sec": 3.57
+  },
+  {
+    "qid": "q0471",
+    "gold_index": 2,
+    "translation": "Q: With regard to the response to this question, how does AOL differ?\nA: The user agreement of AOL does not allow for the use of instant messaging.\nB: AOL will soon cease operations and close its services.\nC: The user agreement of AOL increases the number of users on Yahoo and Microsoft.\nD: AOL is no longer relevant in the United States.",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 2.29
+  },
+  {
+    "qid": "q0472",
+    "gold_index": 2,
+    "translation": "Q: What can help prevent a new virus from spreading?\nA: Using the internet in the United States\nB: IM (Instant Messaging) service provider's terms of service\nC: AOL's terms of service to restrict access by its users\nD: The partnership between Yahoo and Microsoft",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.93
+  },
+  {
+    "qid": "q0481",
+    "gold_index": 0,
+    "translation": "Q: What did David Headley obtain from the spy equipment in the mission?\nA: News\nB: Maps\nC: Information\nD: Automatic weapons",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.23
+  },
+  {
+    "qid": "q0482",
+    "gold_index": 2,
+    "translation": "Question: What mode of transport did the journalists use to travel to Mumbai?\n\nA: Relly (Train)\nB: Plane\nC: Boat\nD: Car",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.22
+  },
+  {
+    "qid": "q0507",
+    "gold_index": 2,
+    "translation": "Q: Who stated the famous quote \"The time has come\"?\nA: News correspondent\nB: George W. Bush\nC: Gordon Johndroe\nD: The North Korean leader",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.41
+  },
+  {
+    "qid": "q0509",
+    "gold_index": 2,
+    "translation": "Q: With regard to this response, what is the reason they were able to continue moving despite the lack of fresh water?\nA: A small alternative source of water was found below the surface\nB: The usual reaction to a simple command\nC: The lack of access to a keyboard\nD: The presence of a single item among the equipment of Fort Greely",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A (A small alternative source of water was found below the surface)",
+    "sec": 2.44
+  },
+  {
+    "qid": "q0510",
+    "gold_index": 1,
+    "translation": "Q: By what means does a fire spread?\nA: There was a continuous supply of fuel within the reach of the flame\nB: The flame had a high rate of propagation after the initial ignition\nC: The fuel was not properly seasoned\nD: A small foreign object was not able to extinguish the flame",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 1.96
+  },
+  {
+    "qid": "q0527",
+    "gold_index": 2,
+    "translation": "Q: Which of the following statements regarding the 2009 Hungarian Grand Prix is true?\nA: Fernando Alonso won the race.\nB: Piquet Jr. caused a crash.\nC: Piquet Jr. was fired after the race.\nD: The safety car won the race.",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.84
+  },
+  {
+    "qid": "q0528",
+    "gold_index": 0,
+    "translation": "Q: How did the car crash?\nA: A few seconds after Alonso stopped at the pit stop\nB: At the time this car was being forced to stop\nC: Before the safe exit of the car\nD: After Piquet went to stop the car",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.63
+  },
+  {
+    "qid": "q0536",
+    "gold_index": 3,
+    "translation": "Q: When speaking to Fluke, who was it that used harsh words and hit people?\nA: Doctor\nB: Women's health advocates\nC: Women\nD: Everyone, women and men",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.48
+  },
+  {
+    "qid": "q0537",
+    "gold_index": 2,
+    "translation": "Q: With regard to the problem stated here, what do most people avoid discussing with women?\nA: Menstruation\nB: Business matters\nC: Women's health\nD: Luck",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.33
+  },
+  {
+    "qid": "q0551",
+    "gold_index": 2,
+    "translation": "Q: What kind of faith did Roberts abandon when he tried to prove otherwise?\nA: Justice in arguing judgments\nB: The established principle of the Court\nC: Yes, we will start over\nD: Right to freedom",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage discusses Roberts' refusal to comment on the timing of when he believes life begins, his affirmation of Roe v. Wade as settled law, and his belief in the implied right to privacy. None of these choices directly relate to \"faith\" in the traditional sense. However, given the context, the most fitting choice would be:\n\n**B: The established principle of the Court**\n\nThis refers to Roberts' abandonment of a previously held belief or principle (in this case, the established principle of the Court regarding abortion rights) in favor of a more nuanced or unspoken stance.",
+    "sec": 4.25
+  },
+  {
+    "qid": "q0552",
+    "gold_index": 3,
+    "translation": "Q: What case did Roberts' dissent not support strongly enough to argue?\nA: The precedent of Court Mastery\nB: Roe v. Wade\nC: The right to privacy\nD: The procedural rules of litigation",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.38
+  },
+  {
+    "qid": "q0553",
+    "gold_index": 0,
+    "translation": "Q: Where is the middle part of the wing located?\nA: Above\nB: Throughout the city\nC: Behind where the first jet of language is released\nD: At the edge of the book's page",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not contain any information about the location of the \"middle part of the wing.\" Therefore, based on the given options, the correct answer is **D: At the edge of the book's page** (as it is the only option that does not relate to the content of the passage).",
+    "sec": 2.85
+  },
+  {
+    "qid": "q0554",
+    "gold_index": 3,
+    "translation": "Q: With reference to this crash, where were the new passengers not seated?\nA: Early\nB: 8:46\nC: Nighttime\nD: Uninterrupted thoughts",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.32
+  },
+  {
+    "qid": "q0577",
+    "gold_index": 1,
+    "translation": "Q: With this answer, what will happen to that woman, Mswisi?\nA: Her various issues will be addressed\nB: She will be left alone\nC: She will be assisted by 5 people\nD: She will be called and given an appointment",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "Based on the passage, the most appropriate answer is **A: Her various issues will be addressed**. The passage discusses safety recommendations for women travelers, including dealing with cultural differences and potential harassment. There's no specific mention of a woman named Mswisi or her issues, but the general advice implies that addressing various issues would be the outcome.",
+    "sec": 3.32
+  },
+  {
+    "qid": "q0601",
+    "gold_index": 3,
+    "translation": "Q: With regard to this year's budget, which of the following best describes the increase in the number of vehicles in the government fleet?\nA: Increase in the number of vehicles by 300 this year\nB: Obtain a total of 300 vehicles this year\nC: Acquire 1,300 additional vehicles\nD: Reduce the number of vehicles in the fleet",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 2.31
+  },
+  {
+    "qid": "q0602",
+    "gold_index": 0,
+    "translation": "Q: How does the system address the issue?\nA: They increase the fee by 300 units or more\nB: They conduct an investigation into the problems of the farm\nC: They increase the fee by 1,300 units or more\nD: The issues of the market are resolved by providing subsidies",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 2.03
+  },
+  {
+    "qid": "q0608",
+    "gold_index": 2,
+    "translation": "Q: Where was the lockdown lifted?\nA: United States (Meleki)\nB: Puerto Rico\nC: Palawan\nD: Japan",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.13
+  },
+  {
+    "qid": "q0609",
+    "gold_index": 1,
+    "translation": "Q: Is it true about the melons that were seized at the port?\nA: It was released in Puerto Princesa\nB: It is for Palawan\nC: It is the second-hand fruit melons\nD: It was confiscated in the seventh melon warehouse of the American Navy",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "Based on the passage, none of the provided choices (A, B, C, or D) accurately reflect the information given. The passage does not mention melons or any details about their seizure at a port. Therefore, the correct answer is:\n\nD: It was confiscated in the seventh melon warehouse of the American Navy (not supported by the passage)",
+    "sec": 3.47
+  },
+  {
+    "qid": "q0612",
+    "gold_index": 1,
+    "translation": "Q: What do you call a lack of courage?\nA: Fear of failure\nB: A bad habit\nC: Fear\nD: Unfavorable circumstances",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.22
+  },
+  {
+    "qid": "q0613",
+    "gold_index": 3,
+    "translation": "Q: Where did the ghost appear?\nA: In a dark place\nB: In a place with calm atmosphere\nC: In a place of cooperation\nD: In a place of storm",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not mention a \"ghost\" appearing anywhere. Therefore, the correct answer is **not applicable** (N/A).\n\nGiven the context, none of the options (A, B, C, or D) align with the described event.",
+    "sec": 2.47
+  },
+  {
+    "qid": "q0620",
+    "gold_index": 1,
+    "translation": "Q: When did India gain independence?\nA: 11\nB: 7\nC: 2\nD: 36",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not contain any information about India's independence. Therefore, the correct answer is **D: 36** (as a placeholder, indicating the passage's last mentioned number, which is irrelevant to the question).",
+    "sec": 2.15
+  },
+  {
+    "qid": "q0621",
+    "gold_index": 0,
+    "translation": "Question: With regard to this answer, which option represents the highest additional time available?\nA: 70\nB: 36\nC: 100\nD: 41",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.47
+  },
+  {
+    "qid": "q0626",
+    "gold_index": 2,
+    "translation": "Q: Did Peter Lenz die?\nA: He was in a coma\nB: After he fell off his bike\nC: In the hospital\nD: He was with a doctor",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.35
+  },
+  {
+    "qid": "q0627",
+    "gold_index": 1,
+    "translation": "Q: Who is Xavier Zayat?\nA: A computer repair technician\nB: A top manager of sports teams\nC: A doctor\nD: A network",
+    "pred_letter": "B",
+    "correct": true,
+    "answer": "B",
+    "sec": 1.28
+  },
+  {
+    "qid": "q0634",
+    "gold_index": 1,
+    "translation": "Q: With regard to the effects of excessive drinking, what is the greatest risk factor?\nA: Listening\nB: Observing\nC: Touching\nD: Drinking",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.24
+  },
+  {
+    "qid": "q0635",
+    "gold_index": 2,
+    "translation": "Q: If consumed, what can prevent the effects of alcohol?\nA: Drinking beer with methanol\nB: Consuming alcohol with no restrictions\nC: Drinking alcohol in small amounts\nD: Drinking with a different person",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.38
+  },
+  {
+    "qid": "q0646",
+    "gold_index": 0,
+    "translation": "Q: When crossing a bridge, what should one avoid doing to ensure safety?\nA: Having a high speed\nB: Not sharing a place close to the edge with any animal\nC: Performing any action that might cause a fall\nD: Stopping in the middle of the bridge",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.78
+  },
+  {
+    "qid": "q0647",
+    "gold_index": 3,
+    "translation": "Q: Is it among these that languages have been lost?\nA: Bandia\nB: Isiyo ya kiasili\nC: Imebuniwa\nD: Kikaboni",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.37
+  },
+  {
+    "qid": "q0648",
+    "gold_index": 2,
+    "translation": "Q: Which language is most effective in resolving communication barriers?\nA: It is a language that is designed to facilitate communication between people who have different language backgrounds\nB: It is a language that is native and has been well-developed\nC: It is a language that has been created to overcome communication difficulties\nD: It is a language that has been extensively modified to accommodate various language nuances",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 2.31
+  },
+  {
+    "qid": "q0651",
+    "gold_index": 1,
+    "translation": "Q: Why is Catalan often written with many accents and signs in Barcelona?\nA: It is more widely spoken in Spain\nB: It was the first official language of this place\nC: Yes, it is the language spoken in Barcelona\nD: Public transport and street signs use Catalan more frequently and intensely",
+    "pred_letter": "B",
+    "correct": true,
+    "answer": "B",
+    "sec": 1.87
+  },
+  {
+    "qid": "q0652",
+    "gold_index": 1,
+    "translation": "Q: Which language is among the official languages in Barcelona, Spain, and is spoken with increasing observation?\nA: English\nB: Catalan\nC: Spanish\nD: French",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.17
+  },
+  {
+    "qid": "q0684",
+    "gold_index": 1,
+    "translation": "Q: With regard to this question, what type of material is best for insulation in a cold and windy environment?\nA: Insulation made by laying down sheets\nB: Insulation made with materials from the depths of the sea\nC: Insulation made with sheets on top\nD: Insulation made with 1/5th inch fabric pieces",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage discusses the need for suitable footwear with deep patterns and soft materials for cold temperatures. It also mentions that sand, gravel, or salt (calcium chloride) is scattered on roads or paths to improve traction. None of the options provided (A, B, C, or D) directly correspond to the type of material best suited for insulation in a cold and windy environment as described in the passage.\n\nHowever, based on the context of the passage, the most relevant characteristic for insulation is the material's ability to retain warmth, which is more related to the material's composition than the method of application. Given this interpretation, the closest match would be a material that is soft enough in cold temperatures, which aligns most closely with the requirement for footwear described in the passage.\n\nTherefore, the most appropriate answer would be the one that most closely matches a material that can retain warmth in cold temperatures, even if it is not explicitly stated. Among the options, the closest would be:\n\nC: Insulation made with sheets on top (assuming this implies a material that can trap air and retain warmth)",
+    "sec": 7.25
+  },
+  {
+    "qid": "q0685",
+    "gold_index": 3,
+    "translation": "Q: Which of these can help improve speed on a slippery road with a smooth surface?\nA: Chumvi (Clutch)\nB: Kokoto (Steering)\nC: Mchanga (Gear)\nD: Maji (Water)",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not mention any of the options (Chumvi, Kokoto, Mchanga, Maji) as ways to improve speed on a slippery road with a smooth surface. The text discusses the importance of suitable footwear and traction-enhancing devices like studs for improving grip, not speed.\n\nTherefore, the correct answer is **none of the above (A, B, C, D)**.",
+    "sec": 3.57
+  },
+  {
+    "qid": "q0696",
+    "gold_index": 1,
+    "translation": "Q: With regard to the dangers faced by a traveler at sea, which of the following is the most significant?\nA: The speed of the wind at night\nB: The sight of a dangerous current\nC: The power that causes the current\nD: The amount of water in the current",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.84
+  },
+  {
+    "qid": "q0697",
+    "gold_index": 3,
+    "translation": "Q: Is it safe for tourists to visit places without proper sanitation?\nA: Love for water \nB: Dangers\nC: Hypothermia\nD: Being washed away by the rain",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.51
+  },
+  {
+    "qid": "q0731",
+    "gold_index": 1,
+    "translation": "Q: In communication with foreigners, what caused the misunderstanding?\nA: The ruler's poor English\nB: A misunderstanding due to a language barrier\nC: The confusion caused by broken sentences\nD: A large mistake that went unnoticed",
+    "pred_letter": "B",
+    "correct": true,
+    "answer": "B",
+    "sec": 1.59
+  },
+  {
+    "qid": "q0732",
+    "gold_index": 0,
+    "translation": "Q: With this answer, which of the following can be avoided by the ruler of the sea?\nA: Drowning\nB: A storm\nC: Running aground\nD: A large wave",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A\n\nThe passage discusses safety precautions for riders, not the ruler of the sea. However, among the listed safety concerns for riders, \"Drowning\" is the only one that can be directly avoided (by ensuring the rider does not fall from the horse). The other options (storm, running aground, large wave) are more related to the sea and its natural forces, which a ruler of the sea might not be able to control or avoid.",
+    "sec": 3.48
+  },
+  {
+    "qid": "q0739",
+    "gold_index": 3,
+    "translation": "Q: According to this sign, what should visitors avoid when traveling to Greenland?\nA: A specific behavior that is considered inappropriate due to the overall climate\nB: Wearing heavy clothing, as the summer is very warm\nC: Using the internet, as it might be unreliable\nD: \"Calling Greenland 'Eskimo'\"",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 2.14
+  },
+  {
+    "qid": "q0740",
+    "gold_index": 2,
+    "translation": "Q: With regard to this phenomenon, which of the following factors contributes to the difficulty faced by travelers who do not speak the local language in Greenland?\nA: Scarcity of resources\nB: Lack of communication\nC: Harsh climate\nD: Limited transportation",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.51
+  },
+  {
+    "qid": "q0743",
+    "gold_index": 3,
+    "translation": "Q: ...\nA: ...\nB: ...\nC: ...\nD: ...\n\nQuestion: In conversation with this person, what is the most logical way to address the concern about the child's safety in a simple manner?\nA: A small investigation is necessary for the child's safety on this matter\nB: While we disagree, we understand and respect your perspective, and we will consider it\nC: People with ulterior motives may distort the truth, so we must be careful\nD: Running is not a solution, but it is an immediate action that families with c",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "Based on the passage and the question, the most logical way to address the concern about the child's safety in a simple manner would be:\n\nD: Running is not a solution, but it is an immediate action that families with children should take\n\nThis choice directly addresses the need for swift action to ensure the child's safety, without getting into details of investigations or respecting opposing views.",
+    "sec": 5.22
+  },
+  {
+    "qid": "q0744",
+    "gold_index": 1,
+    "translation": "Q: When communicating with a foreigner, what is the best time to take a break if the conversation requires a bit more time?\nA: The best time is when they are in the middle of explaining\nB: When you show them a shorter way\nC: When children are about to enter the conversation\nD: When the conversation is at its most intense",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 2.21
+  },
+  {
+    "qid": "q0749",
+    "gold_index": 3,
+    "translation": "Q: What should you do if you are required to get a license but are facing difficulties?\nA: Walk in for the license\nB: Make friends with the authorities\nC: Refrain from applying\nD: Provide additional information about your application",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 1.66
+  },
+  {
+    "qid": "q0750",
+    "gold_index": 0,
+    "translation": "Q: What should you do near the port to find people in need of assistance?\nA: Contact the local marina\nB: Stay away\nC: Approach people and offer help\nD: Follow the sound of their voices",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.58
+  },
+  {
+    "qid": "q0772",
+    "gold_index": 1,
+    "translation": "Q: With regard to the historical context of this question, which of the following best explains the ongoing conflict in Jerusalem?\nA: The importance of the city's religious significance\nB: Its status as the historical capital of Israel\nC: Numerous cultural disputes\nD: Deep-rooted historical tensions",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A: The importance of the city's religious significance",
+    "sec": 2.05
+  },
+  {
+    "qid": "q0773",
+    "gold_index": 1,
+    "translation": "Q: Which of the following best describes the relationship between Jerusalem and its historical context?\nA: History of conquest\nB: Lessons from history\nC: Cultural significance\nD: Social dynamics",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.43
+  },
+  {
+    "qid": "q0781",
+    "gold_index": 0,
+    "translation": "Q: What helps to cause a fever and chills?\nA: Wearing clothes that are too hot\nB: Getting wet\nC: Sitting near a cold window\nD: Using a blanket to keep warm",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.56
+  },
+  {
+    "qid": "q0782",
+    "gold_index": 1,
+    "translation": "Q: Which fabric is not made to be washed in a monastery?\nA: Sketi \nB: Suruali fupi\nC: Suruali ndefu\nD: Kanga",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 1.53
+  },
+  {
+    "qid": "q0790",
+    "gold_index": 0,
+    "translation": "Q: With regard to the punishment for this crime, what is the maximum sentence that can be imposed, besides imprisonment?\nA: A fine\nB: A suspended sentence\nC: Community service\nD: Both imprisonment and a fine",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A",
+    "sec": 1.61
+  },
+  {
+    "qid": "q0795",
+    "gold_index": 3,
+    "translation": "Q: Which land type could the travelers afford to buy?\nA: Australia's terrain\nB: A lake's water\nC: Native beer\nD: Grape wine",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 1.3
+  },
+  {
+    "qid": "q0796",
+    "gold_index": 3,
+    "translation": "Q: In conversation, which wine type is generally considered easiest to pair with a variety of foods?\nA: Full-bodied red\nB: Number One\nC: Sauvignon Blanc from New Zealand\nD: Light white",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.54
+  },
+  {
+    "qid": "q0803",
+    "gold_index": 2,
+    "translation": "Q: What is the best time to make a call that cannot be blocked?\nA: While in a familiar country\nB: While on train stations\nC: In a nearby quiet place\nD: On a call-making phone",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not provide specific information about the best time to make a call that cannot be blocked. However, considering the context, the most appropriate choice would be:\n\nA: While in a familiar country\n\nThis choice is the most logical as it implies using a phone in a location where you have no concerns about blocking or censorship, aligning with the passage's discussion about accessibility and convenience.",
+    "sec": 3.41
+  },
+  {
+    "qid": "q0804",
+    "gold_index": 1,
+    "translation": "Q: What can you do if the number you dialed is not reachable?\nA: It can be made unreachable in a specific country\nB: Dial the number again\nC: In a nearby shop\nD: Use a call-back service with additional charges",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.63
+  },
+  {
+    "qid": "q0816",
+    "gold_index": 2,
+    "translation": "Q: What should you do if you feel like you need to calm down immediately?\nA: Go on a high-altitude hiking trip\nB: Go to a quiet place and relax\nC: Turn off all lights\nD: Drive around and use regular speed limits",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.66
+  },
+  {
+    "qid": "q0817",
+    "gold_index": 1,
+    "translation": "Question: Using this metaphor, which animal, when hunting, can communicate with another and embark on a journey together?\nA: Lion\nB: Acacia \nC: Elephant\nD: Rhino",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.36
+  },
+  {
+    "qid": "q0841",
+    "gold_index": 0,
+    "translation": "Q: At what time is it necessary to wear a mask and avoid contact with others?\nA: During the hot season month\nB: On a bus\nC: In a rainy season area\nD: When leaving home",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.54
+  },
+  {
+    "qid": "q0842",
+    "gold_index": 0,
+    "translation": "Q: With regard to the problem presented here, what action should be taken to prevent the soil from eroding when driving on a rainy slope?\nA: Drive the car carefully at a safe speed\nB: Drive down the slope at a steep angle\nC: Drive off-road without tires\nD: Drive without anyone in the car",
+    "pred_letter": "A",
+    "correct": true,
+    "answer": "A",
+    "sec": 2.14
+  },
+  {
+    "qid": "q0847",
+    "gold_index": 2,
+    "translation": "Q: With regard to the flight rules, what is the best course of action for a passenger who needs to change their seat?\nA: The passenger should proceed to Jakarta and be prepared to board at the assigned seat at the beginning.\nB: The passenger should go to Bumthang and needs to leave before 7 o'clock.\nC: The passenger should travel to Paro and needs to depart after 11 o'clock.\nD: The passenger should head east and arrive at their seat before 6 o'clock and 20 minutes.",
+    "pred_letter": null,
+    "correct": false,
+    "answer": "The passage does not provide information about flight rules or seat changes. Therefore, none of the options (A, B, C, or D) can be considered the best course of action based on the given passage.\n\nOutput: None of the above (A, B, C, D)",
+    "sec": 4.55
+  },
+  {
+    "qid": "q0848",
+    "gold_index": 1,
+    "translation": "Q: What is a comfortable time to travel east from a base location, considering the time difference?\nA: It is best to avoid traveling before 8 AM or after 3:30 PM\nB: It is better to travel during the evening\nC: Traveling during the middle of the night is not advisable\nD: Shared taxis can be a good alternative for a more comfortable journey",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C\n\nBased on the passage, it states that \"most, especially those heading to the east and Jakar/Bumthang leave between 06:30 and 07:30.\" This suggests that a comfortable time to travel east would be after these early morning hours, which would be after 8 AM. Therefore, the correct answer is C: Traveling during the middle of the night is not advisable.",
+    "sec": 4.27
+  },
+  {
+    "qid": "q0851",
+    "gold_index": 3,
+    "translation": "Q: When were the Olympic Games postponed?\nA: August 2021\nB: March 2020\nC: September 2021\nD: July 2020",
+    "pred_letter": "D",
+    "correct": true,
+    "answer": "D",
+    "sec": 1.51
+  },
+  {
+    "qid": "q0854",
+    "gold_index": 3,
+    "translation": "Q: With regard to this travel advisory, the traveler needs to obtain what kind of information about the situation of the relative they are going to visit?\nA: From the government of the country where they will be traveling\nB: From the financial institution that provided the travel advice\nC: From the citizens of the country where their relative resides\nD: From their own government",
+    "pred_letter": "A",
+    "correct": false,
+    "answer": "A",
+    "sec": 2.21
+  },
+  {
+    "qid": "q0855",
+    "gold_index": 3,
+    "translation": "Q: When there is a travel advisory, what ability do citizens of a country lack?\nA: They are warned against traveling due to the risk of losing their travel documents.\nB: They are better informed about the political situation in the country.\nC: They are warned against traveling due to health risks.\nD: They receive information about the country's political situation.",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 2.11
+  },
+  {
+    "qid": "q0862",
+    "gold_index": 2,
+    "translation": "Q: Which option is best for a person who wants to avoid getting sick, but cannot afford a doctor's visit?\n\nA: To accompany them on their journey to seek treatment\nB: To use a pepe (herbal remedy) from their insurance policy's list\nC: To save the pepe for later use\nD: \"To keep the pepe in their 'wing'\" (a metaphorical or literal 'wing' is unclear)",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 2.63
+  },
+  {
+    "qid": "q0863",
+    "gold_index": 3,
+    "translation": "Q: With regard to this disaster response, which of the following does not require immediate clarification?\nA: Phone numbers of emergency service providers\nB: Address of the disaster victim\nC: Emergency contact numbers for financial aid\nD: Contact details of the disaster management authority",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.67
+  },
+  {
+    "qid": "q0870",
+    "gold_index": 2,
+    "translation": "Q: Is staying within the Schengen area beneficial for travelers?\nA: Avoiding the need for many visa applications\nB: Saving money\nC: Simplifying various travel arrangements\nD: There is no requirement for travel insurance",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.47
+  },
+  {
+    "qid": "q0887",
+    "gold_index": 2,
+    "translation": "Q: With regard to this problem, what helps to stay calm even under pressure?\nA: To read closely and carefully\nB: To read in a loud voice\nC: To read quickly and fluently\nD: To read close to the horizon",
+    "pred_letter": "C",
+    "correct": true,
+    "answer": "C",
+    "sec": 1.71
+  },
+  {
+    "qid": "q0888",
+    "gold_index": 0,
+    "translation": "Q: What should you do if you are stuck in a pit?\nA: Try to climb out of the pit by using a nearby solid object, and if that doesn't work, try to climb back up\nB: Climb out of the pit using your hands and knees\nC: Climb out of the pit using your feet first\nD: Climb out of the pit from the bottom up",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 2.37
+  },
+  {
+    "qid": "q0890",
+    "gold_index": 0,
+    "translation": "Q: With regard to the challenges faced by female travelers in this context, which of the following best addresses the issue?\nA: Open a dialogue about the situation\nB: Understand that cultural differences can lead to misunderstandings\nC: Provide more opportunities for empowerment\nD: Use force to overcome obstacles",
+    "pred_letter": "B",
+    "correct": false,
+    "answer": "B",
+    "sec": 1.97
+  },
+  {
+    "qid": "q0891",
+    "gold_index": 3,
+    "translation": "Q: ...\nA: ...\nB: ...\nC: ...\nD: ...\n\nQuestion: When communicating with a person who has a different cultural background, what is the best way to assist female travelers?\nA: Understand that a common greeting might not be appropriate\nB: Offer a large gesture of appreciation\nC: Acknowledge that your cultural norms might not apply to them\nD: Assume they have no official identity documents, due to gender norms",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 2.58
+  },
+  {
+    "qid": "q0899",
+    "gold_index": 1,
+    "translation": "Q: Which of the following does not enhance the ability to communicate with animals?\nA: Writing a good letter\nB: Reducing fear from the animal\nC: Keeping a bird's nest with 25 eggs from a blue bird\nD: Offering food to wild animals",
+    "pred_letter": "D",
+    "correct": false,
+    "answer": "D",
+    "sec": 1.66
+  },
+  {
+    "qid": "q0900",
+    "gold_index": 3,
+    "translation": "Q: Is it possible to prevent the spread of misinformation online?\nA: It is impossible.\nB: Difficult to implement.\nC: Possible through user education.\nD: Only effective with government regulation.",
+    "pred_letter": "C",
+    "correct": false,
+    "answer": "C",
+    "sec": 1.32
+  }
+]

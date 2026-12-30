@@ -1,0 +1,5 @@
+method,backbone,shot_5_mean,shot_5_ci95,shot_5_str,shot_1_mean,shot_1_ci95,shot_1_str,params_m,ms_per_episode
+Baseline (ResNet18 FT),ResNet18,75.5756,0.7437,75.58 ± 0.74,,,-,11.202,85.607
+MAML (ResNet12 FOMAML),ResNet12,38.5044,0.6722,38.50 ± 0.67,,,-,12.469,160.364
+ResNet12 (CE) + ProtoNet,ResNet12,75.8,0.7349,75.80 ± 0.73,59.2333,0.9026,59.23 ± 0.90,12.465,43.381
+Ours (CE+Align + DC + APU),ResNet12+CalUnit,75.9822,0.7841,75.98 ± 0.78,63.9067,1.1636,63.91 ± 1.16,12.467,47.194

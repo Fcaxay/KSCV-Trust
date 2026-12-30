@@ -1,0 +1,7 @@
+{
+  "cross_to_parallel": {
+    "n": 135,
+    "accuracy": 0.319,
+    "avg_sec": 0.84
+  }
+}

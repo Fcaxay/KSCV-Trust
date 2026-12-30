@@ -1,0 +1,92 @@
+{
+  "test_episodes": 600,
+  "q_query": 15,
+  "hyperparams": {
+    "top_k": 2,
+    "alpha": 0.21,
+    "beta": 0.5,
+    "apu_iters": 3,
+    "apu_temp": 10.0,
+    "apu_momentum": 0.5
+  },
+  "results": [
+    {
+      "method": "ResNet12 (CE) + ProtoNet",
+      "backbone": "ResNet12",
+      "mode": "proto_raw",
+      "shot_5_mean": 75.8,
+      "shot_5_ci95": 0.7349,
+      "shot_5_str": "75.80 ± 0.73",
+      "shot_1_mean": 59.2333,
+      "shot_1_ci95": 0.9026,
+      "shot_1_str": "59.23 ± 0.90",
+      "params_m": 12.465,
+      "ms_per_episode": 43.381
+    },
+    {
+      "method": "ResNet12 (CE+Align) + ProtoNet",
+      "backbone": "ResNet12+CalUnit",
+      "mode": "proto_raw",
+      "shot_5_mean": 74.6111,
+      "shot_5_ci95": 0.7321,
+      "shot_5_str": "74.61 ± 0.73",
+      "shot_1_mean": 59.0356,
+      "shot_1_ci95": 0.9039,
+      "shot_1_str": "59.04 ± 0.90",
+      "params_m": 12.467,
+      "ms_per_episode": 43.387
+    },
+    {
+      "method": "ResNet12 (CE+Align) + Tukey+L2",
+      "backbone": "ResNet12+CalUnit",
+      "mode": "tukey_l2",
+      "shot_5_mean": 74.7022,
+      "shot_5_ci95": 0.7223,
+      "shot_5_str": "74.70 ± 0.72",
+      "shot_1_mean": 59.4267,
+      "shot_1_ci95": 0.9003,
+      "shot_1_str": "59.43 ± 0.90",
+      "params_m": 12.467,
+      "ms_per_episode": 43.461
+    },
+    {
+      "method": "ResNet12 (CE+Align) + DC",
+      "backbone": "ResNet12+CalUnit",
+      "mode": "dc_only",
+      "shot_5_mean": 73.2,
+      "shot_5_ci95": 0.7675,
+      "shot_5_str": "73.20 ± 0.77",
+      "shot_1_mean": 58.1089,
+      "shot_1_ci95": 0.9855,
+      "shot_1_str": "58.11 ± 0.99",
+      "params_m": 12.467,
+      "ms_per_episode": 44.87
+    },
+    {
+      "method": "ResNet12 (CE+Align) + APU",
+      "backbone": "ResNet12+CalUnit",
+      "mode": "apu_only",
+      "shot_5_mean": 76.5578,
+      "shot_5_ci95": 0.7602,
+      "shot_5_str": "76.56 ± 0.76",
+      "shot_1_mean": 65.5711,
+      "shot_1_ci95": 1.0753,
+      "shot_1_str": "65.57 ± 1.08",
+      "params_m": 12.467,
+      "ms_per_episode": 45.386
+    },
+    {
+      "method": "Ours (CE+Align + DC + APU)",
+      "backbone": "ResNet12+CalUnit",
+      "mode": "dc_apu",
+      "shot_5_mean": 75.9822,
+      "shot_5_ci95": 0.7841,
+      "shot_5_str": "75.98 ± 0.78",
+      "shot_1_mean": 63.9067,
+      "shot_1_ci95": 1.1636,
+      "shot_1_str": "63.91 ± 1.16",
+      "params_m": 12.467,
+      "ms_per_episode": 47.194
+    }
+  ]
+}

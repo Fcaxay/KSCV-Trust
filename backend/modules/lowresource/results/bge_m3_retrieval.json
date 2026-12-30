@@ -1,0 +1,19 @@
+{
+  "model": "bge-m3",
+  "n_docs": 488,
+  "n_queries": 141,
+  "modes": {
+    "cross_lingual": {
+      "recall@1": 0.7801,
+      "recall@5": 0.922,
+      "recall@10": 0.9504,
+      "mrr@10": 0.8392
+    },
+    "monolingual": {
+      "recall@1": 0.8723,
+      "recall@5": 0.9716,
+      "recall@10": 0.9858,
+      "mrr@10": 0.9188
+    }
+  }
+}

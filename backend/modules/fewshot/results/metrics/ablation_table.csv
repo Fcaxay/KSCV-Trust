@@ -1,0 +1,7 @@
+method,backbone,mode,shot_5_mean,shot_5_ci95,shot_5_str,shot_1_mean,shot_1_ci95,shot_1_str,params_m,ms_per_episode
+ResNet12 (CE) + ProtoNet,ResNet12,proto_raw,75.8,0.7349,75.80 ± 0.73,59.2333,0.9026,59.23 ± 0.90,12.465,43.381
+ResNet12 (CE+Align) + ProtoNet,ResNet12+CalUnit,proto_raw,74.6111,0.7321,74.61 ± 0.73,59.0356,0.9039,59.04 ± 0.90,12.467,43.387
+ResNet12 (CE+Align) + Tukey+L2,ResNet12+CalUnit,tukey_l2,74.7022,0.7223,74.70 ± 0.72,59.4267,0.9003,59.43 ± 0.90,12.467,43.461
+ResNet12 (CE+Align) + DC,ResNet12+CalUnit,dc_only,73.2,0.7675,73.20 ± 0.77,58.1089,0.9855,58.11 ± 0.99,12.467,44.87
+ResNet12 (CE+Align) + APU,ResNet12+CalUnit,apu_only,76.5578,0.7602,76.56 ± 0.76,65.5711,1.0753,65.57 ± 1.08,12.467,45.386
+Ours (CE+Align + DC + APU),ResNet12+CalUnit,dc_apu,75.9822,0.7841,75.98 ± 0.78,63.9067,1.1636,63.91 ± 1.16,12.467,47.194

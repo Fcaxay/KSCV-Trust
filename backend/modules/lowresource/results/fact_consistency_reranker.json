@@ -1,0 +1,4 @@
+{
+  "method": "contrastive option-evidence scorer (InfoNCE, diagonal weights)",
+  "train_queries": 624
+}

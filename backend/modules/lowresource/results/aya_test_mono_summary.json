@@ -1,0 +1,8 @@
+{
+  "rag_mono": {
+    "n": 141,
+    "accuracy": 0.333,
+    "avg_sec": 0.86,
+    "parse_failures": 0
+  }
+}

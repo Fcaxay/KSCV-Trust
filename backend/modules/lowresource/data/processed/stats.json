@@ -1,0 +1,21 @@
+{
+  "source": "Belebele (swh_Latn + eng_Latn)",
+  "n_swahili_questions": 900,
+  "n_english_questions": 900,
+  "n_joined_questions": 900,
+  "n_unique_passages": 488,
+  "missing_english": 0,
+  "join_key_mismatch": 0,
+  "answer_index_mismatches": 0,
+  "split_by_passage": {
+    "train": 341,
+    "dev": 73,
+    "test": 74
+  },
+  "split_by_question": {
+    "train": 624,
+    "dev": 135,
+    "test": 141
+  },
+  "note": "Belebele is officially a test set; this is a course re-split by passage."
+}

@@ -1,0 +1,1248 @@
+[
+  {
+    "id": "q01",
+    "text": "约书亚·本吉奥所在的大学位于哪座城市？",
+    "level": 2,
+    "start": "r01",
+    "hops": 2,
+    "chain": [
+      "affiliated_with",
+      "located_in"
+    ],
+    "answer": "c06",
+    "answer_name": "蒙特利尔",
+    "answer_type": "city",
+    "chain_types": [
+      "institution",
+      "city"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t01",
+      "t07"
+    ],
+    "gold_path": [
+      "r01",
+      "i07",
+      "c06"
+    ],
+    "gold_relations": [
+      "affiliated_with",
+      "located_in"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q02",
+    "text": "论文《Attention Is All You Need》发表的会议主要关注哪个领域？",
+    "level": 2,
+    "start": "p01",
+    "hops": 2,
+    "chain": [
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "venue",
+      "topic"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t04",
+      "t01"
+    ],
+    "gold_path": [
+      "p01",
+      "v01",
+      "t12"
+    ],
+    "gold_relations": [
+      "published_in",
+      "has_field"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q03",
+    "text": "何恺明在 2016 年发表的 ResNet 论文发表在哪个会议？",
+    "level": 2,
+    "start": "r06",
+    "hops": 2,
+    "chain": [
+      "authored",
+      "published_in"
+    ],
+    "answer": "v04",
+    "answer_name": "CVPR",
+    "answer_type": "venue",
+    "chain_types": [
+      "paper",
+      "venue"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2016
+      }
+    ],
+    "topic_hint": [
+      "t03",
+      "t01"
+    ],
+    "gold_path": [
+      "r06",
+      "p02",
+      "v04"
+    ],
+    "gold_relations": [
+      "authored",
+      "published_in"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q04",
+    "text": "知识图谱领域 2014 年发表的 TransH 论文发表在哪个会议？",
+    "level": 2,
+    "start": "t05",
+    "hops": 2,
+    "chain": [
+      "has_topic^",
+      "published_in"
+    ],
+    "answer": "v07",
+    "answer_name": "AAAI",
+    "answer_type": "venue",
+    "chain_types": [
+      "paper",
+      "venue"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2014
+      }
+    ],
+    "topic_hint": [
+      "t05",
+      "t17"
+    ],
+    "gold_path": [
+      "t05",
+      "p09",
+      "v07"
+    ],
+    "gold_relations": [
+      "has_topic^",
+      "published_in"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q05",
+    "text": "李飞飞 2015 年发表的视觉语义对齐论文发表在哪个会议？",
+    "level": 2,
+    "start": "r04",
+    "hops": 2,
+    "chain": [
+      "authored",
+      "published_in"
+    ],
+    "answer": "v04",
+    "answer_name": "CVPR",
+    "answer_type": "venue",
+    "chain_types": [
+      "paper",
+      "venue"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2015
+      }
+    ],
+    "topic_hint": [
+      "t03",
+      "t08"
+    ],
+    "gold_path": [
+      "r04",
+      "p26",
+      "v04"
+    ],
+    "gold_relations": [
+      "authored",
+      "published_in"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q06",
+    "text": "获得 2017 年国家自然科学奖的学者任职于哪所大学？",
+    "level": 2,
+    "start": "a07",
+    "hops": 2,
+    "chain": [
+      "won_award^",
+      "affiliated_with"
+    ],
+    "answer": "i03",
+    "answer_name": "南京大学",
+    "answer_type": "institution",
+    "chain_types": [
+      "researcher",
+      "institution"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t12",
+      "t13"
+    ],
+    "gold_path": [
+      "a07",
+      "r08",
+      "i03"
+    ],
+    "gold_relations": [
+      "won_award^",
+      "affiliated_with"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "q07",
+    "text": "论文《Deep Learning》发表的期刊主要关注哪个领域？",
+    "level": 2,
+    "start": "p13",
+    "hops": 2,
+    "chain": [
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t15",
+    "answer_name": "综合科学",
+    "answer_type": "topic",
+    "chain_types": [
+      "venue",
+      "topic"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t01",
+      "t12"
+    ],
+    "gold_path": [
+      "p13",
+      "v10",
+      "t15"
+    ],
+    "gold_relations": [
+      "published_in",
+      "has_field"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "q08",
+    "text": "张钹研究的领域中，2016 年发表的论文是哪一篇？",
+    "level": 2,
+    "start": "r09",
+    "hops": 2,
+    "chain": [
+      "research_area",
+      "has_topic^"
+    ],
+    "answer": "p16",
+    "answer_name": "Explainable Artificial Intelligence: A Survey",
+    "answer_type": "paper",
+    "chain_types": [
+      "topic",
+      "paper"
+    ],
+    "constraints": [
+      {
+        "depth": 2,
+        "attr": "year",
+        "value": 2016
+      }
+    ],
+    "topic_hint": [
+      "t13",
+      "t09"
+    ],
+    "gold_path": [
+      "r09",
+      "t09",
+      "p16"
+    ],
+    "gold_relations": [
+      "research_area",
+      "has_topic^"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q09",
+    "text": "ResNet 论文引用的 ImageNet 论文发表在哪个会议？",
+    "level": 2,
+    "start": "p02",
+    "hops": 2,
+    "chain": [
+      "cites",
+      "published_in"
+    ],
+    "answer": "v01",
+    "answer_name": "NeurIPS",
+    "answer_type": "venue",
+    "chain_types": [
+      "paper",
+      "venue"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t03",
+      "t01"
+    ],
+    "gold_path": [
+      "p02",
+      "p03",
+      "v01"
+    ],
+    "gold_relations": [
+      "cites",
+      "published_in"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q10",
+    "text": "何恺明所在的微软亚洲研究院位于哪座城市？",
+    "level": 2,
+    "start": "r06",
+    "hops": 2,
+    "chain": [
+      "affiliated_with",
+      "located_in"
+    ],
+    "answer": "c01",
+    "answer_name": "北京",
+    "answer_type": "city",
+    "chain_types": [
+      "institution",
+      "city"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t03",
+      "t01"
+    ],
+    "gold_path": [
+      "r06",
+      "i09",
+      "c01"
+    ],
+    "gold_relations": [
+      "affiliated_with",
+      "located_in"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q11",
+    "text": "杰弗里·辛顿的学生中，获得图灵奖的那位，其论文发表在哪个期刊？",
+    "level": 3,
+    "start": "r02",
+    "hops": 3,
+    "chain": [
+      "advised_by^",
+      "authored",
+      "published_in"
+    ],
+    "answer": "v10",
+    "answer_name": "Nature",
+    "answer_type": "venue",
+    "chain_types": [
+      "researcher",
+      "paper",
+      "venue"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "award_name",
+        "value": "图灵奖"
+      }
+    ],
+    "topic_hint": [
+      "t01",
+      "t12"
+    ],
+    "gold_path": [
+      "r02",
+      "r03",
+      "p13",
+      "v10"
+    ],
+    "gold_relations": [
+      "advised_by^",
+      "authored",
+      "published_in"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q12",
+    "text": "杰弗里·辛顿 2015 年参与撰写的《Deep Learning》发表的期刊关注什么领域？",
+    "level": 3,
+    "start": "r02",
+    "hops": 3,
+    "chain": [
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t15",
+    "answer_name": "综合科学",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2015
+      }
+    ],
+    "topic_hint": [
+      "t01",
+      "t12"
+    ],
+    "gold_path": [
+      "r02",
+      "p13",
+      "v10",
+      "t15"
+    ],
+    "gold_relations": [
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q13",
+    "text": "伊利亚·苏茨克维 2017 年参与撰写的 Transformer 论文发表的会议关注什么领域？",
+    "level": 3,
+    "start": "r13",
+    "hops": 3,
+    "chain": [
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2017
+      }
+    ],
+    "topic_hint": [
+      "t04",
+      "t01"
+    ],
+    "gold_path": [
+      "r13",
+      "p01",
+      "v01",
+      "t12"
+    ],
+    "gold_relations": [
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q14",
+    "text": "TransH 论文引用的 TransE 论文发表的会议关注什么领域？",
+    "level": 3,
+    "start": "p09",
+    "hops": 3,
+    "chain": [
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t05",
+      "t17"
+    ],
+    "gold_path": [
+      "p09",
+      "p08",
+      "v01",
+      "t12"
+    ],
+    "gold_relations": [
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q15",
+    "text": "李飞飞 2015 年发表在 CVPR 的论文，该会议主要关注什么领域？",
+    "level": 3,
+    "start": "r04",
+    "hops": 3,
+    "chain": [
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t03",
+    "answer_name": "计算机视觉",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2015
+      },
+      {
+        "depth": 1,
+        "attr": "venue",
+        "value": "v04"
+      }
+    ],
+    "topic_hint": [
+      "t03",
+      "t08"
+    ],
+    "gold_path": [
+      "r04",
+      "p26",
+      "v04",
+      "t03"
+    ],
+    "gold_relations": [
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q16",
+    "text": "知识图谱领域 2014 年发表的论文，其会议主要关注什么领域？",
+    "level": 3,
+    "start": "t05",
+    "hops": 3,
+    "chain": [
+      "has_topic^",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t13",
+    "answer_name": "人工智能",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2014
+      }
+    ],
+    "topic_hint": [
+      "t05",
+      "t17"
+    ],
+    "gold_path": [
+      "t05",
+      "p09",
+      "v07",
+      "t13"
+    ],
+    "gold_relations": [
+      "has_topic^",
+      "published_in",
+      "has_field"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "q17",
+    "text": "张钹研究的领域中，2016 年发表的论文发表在哪个会议？",
+    "level": 3,
+    "start": "r09",
+    "hops": 3,
+    "chain": [
+      "research_area",
+      "has_topic^",
+      "published_in"
+    ],
+    "answer": "v07",
+    "answer_name": "AAAI",
+    "answer_type": "venue",
+    "chain_types": [
+      "topic",
+      "paper",
+      "venue"
+    ],
+    "constraints": [
+      {
+        "depth": 2,
+        "attr": "year",
+        "value": 2016
+      }
+    ],
+    "topic_hint": [
+      "t13",
+      "t09"
+    ],
+    "gold_path": [
+      "r09",
+      "t09",
+      "p16",
+      "v07"
+    ],
+    "gold_relations": [
+      "research_area",
+      "has_topic^",
+      "published_in"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "q18",
+    "text": "图神经网络综述引用的论文发表的会议主要关注什么领域？",
+    "level": 3,
+    "start": "p27",
+    "hops": 3,
+    "chain": [
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t06",
+      "t05"
+    ],
+    "gold_path": [
+      "p27",
+      "p07",
+      "v03",
+      "t12"
+    ],
+    "gold_relations": [
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "q19",
+    "text": "克里斯托弗·曼宁 2019 年参与撰写的 BERT 论文发表的会议关注什么领域？",
+    "level": 3,
+    "start": "r12",
+    "hops": 3,
+    "chain": [
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t04",
+    "answer_name": "自然语言处理",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2019
+      }
+    ],
+    "topic_hint": [
+      "t04",
+      "t01"
+    ],
+    "gold_path": [
+      "r12",
+      "p05",
+      "v06",
+      "t04"
+    ],
+    "gold_relations": [
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q20",
+    "text": "CLIP 论文引用的 ImageNet 论文发表的会议关注什么领域？",
+    "level": 3,
+    "start": "p10",
+    "hops": 3,
+    "chain": [
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [],
+    "topic_hint": [
+      "t08",
+      "t03"
+    ],
+    "gold_path": [
+      "p10",
+      "p03",
+      "v01",
+      "t12"
+    ],
+    "gold_relations": [
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q21",
+    "text": "杰弗里·辛顿的学生中，获得图灵奖的那位所在大学位于哪个国家？",
+    "level": 4,
+    "start": "r02",
+    "hops": 4,
+    "chain": [
+      "advised_by^",
+      "affiliated_with",
+      "located_in",
+      "located_in"
+    ],
+    "answer": "y02",
+    "answer_name": "美国",
+    "answer_type": "country",
+    "chain_types": [
+      "researcher",
+      "institution",
+      "city",
+      "country"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "award_name",
+        "value": "图灵奖"
+      }
+    ],
+    "topic_hint": [
+      "t01",
+      "t12"
+    ],
+    "gold_path": [
+      "r02",
+      "r03",
+      "i08",
+      "c07",
+      "y02"
+    ],
+    "gold_relations": [
+      "advised_by^",
+      "affiliated_with",
+      "located_in",
+      "located_in"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q22",
+    "text": "辛顿的学生中，2020 年发表 GPT-3 论文的那位，该论文发表的会议关注什么领域？",
+    "level": 4,
+    "start": "r02",
+    "hops": 4,
+    "chain": [
+      "advised_by^",
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "researcher",
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 2,
+        "attr": "year",
+        "value": 2020
+      }
+    ],
+    "topic_hint": [
+      "t04",
+      "t07"
+    ],
+    "gold_path": [
+      "r02",
+      "r13",
+      "p06",
+      "v01",
+      "t12"
+    ],
+    "gold_relations": [
+      "advised_by^",
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q23",
+    "text": "NeurIPS 关注的机器学习领域中，获得图灵奖的学者任职的大学位于哪座城市？",
+    "level": 4,
+    "start": "v01",
+    "hops": 4,
+    "chain": [
+      "has_field",
+      "research_area^",
+      "affiliated_with",
+      "located_in"
+    ],
+    "answer": "c05",
+    "answer_name": "多伦多",
+    "answer_type": "city",
+    "chain_types": [
+      "topic",
+      "researcher",
+      "institution",
+      "city"
+    ],
+    "constraints": [
+      {
+        "depth": 2,
+        "attr": "award_name",
+        "value": "图灵奖"
+      }
+    ],
+    "topic_hint": [
+      "t12",
+      "t01"
+    ],
+    "gold_path": [
+      "v01",
+      "t12",
+      "r02",
+      "i06",
+      "c05"
+    ],
+    "gold_relations": [
+      "has_field",
+      "research_area^",
+      "affiliated_with",
+      "located_in"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q24",
+    "text": "ResNet 引用的 ImageNet 论文作者中，获得图灵奖的那位任职的大学位于哪座城市？",
+    "level": 4,
+    "start": "p02",
+    "hops": 4,
+    "chain": [
+      "cites",
+      "authored^",
+      "affiliated_with",
+      "located_in"
+    ],
+    "answer": "c05",
+    "answer_name": "多伦多",
+    "answer_type": "city",
+    "chain_types": [
+      "paper",
+      "researcher",
+      "institution",
+      "city"
+    ],
+    "constraints": [
+      {
+        "depth": 2,
+        "attr": "award_name",
+        "value": "图灵奖"
+      }
+    ],
+    "topic_hint": [
+      "t03",
+      "t01"
+    ],
+    "gold_path": [
+      "p02",
+      "p03",
+      "r02",
+      "i06",
+      "c05"
+    ],
+    "gold_relations": [
+      "cites",
+      "authored^",
+      "affiliated_with",
+      "located_in"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "q25",
+    "text": "杰森·魏 2022 年的思维链论文引用的 GPT-3 论文发表在哪个会议，该会议关注什么领域？",
+    "level": 4,
+    "start": "r27",
+    "hops": 4,
+    "chain": [
+      "authored",
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2022
+      }
+    ],
+    "topic_hint": [
+      "t04",
+      "t16"
+    ],
+    "gold_path": [
+      "r27",
+      "p11",
+      "p06",
+      "v01",
+      "t12"
+    ],
+    "gold_relations": [
+      "authored",
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "q26",
+    "text": "王振 2014 年的 TransH 论文引用的论文作者中，获得图灵奖的那位任职于哪所大学？",
+    "level": 4,
+    "start": "r25",
+    "hops": 4,
+    "chain": [
+      "authored",
+      "cites",
+      "authored^",
+      "affiliated_with"
+    ],
+    "answer": "i07",
+    "answer_name": "蒙特利尔大学",
+    "answer_type": "institution",
+    "chain_types": [
+      "paper",
+      "paper",
+      "researcher",
+      "institution"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2014
+      },
+      {
+        "depth": 3,
+        "attr": "award_name",
+        "value": "图灵奖"
+      }
+    ],
+    "topic_hint": [
+      "t05",
+      "t17"
+    ],
+    "gold_path": [
+      "r25",
+      "p09",
+      "p08",
+      "r01",
+      "i07"
+    ],
+    "gold_relations": [
+      "authored",
+      "cites",
+      "authored^",
+      "affiliated_with"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "q27",
+    "text": "张钹 2020 年参与撰写的可信 AI 综述引用的可解释 AI 综述发表在哪个会议，该会议关注什么领域？",
+    "level": 4,
+    "start": "r09",
+    "hops": 4,
+    "chain": [
+      "authored",
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t13",
+    "answer_name": "人工智能",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2020
+      }
+    ],
+    "topic_hint": [
+      "t13",
+      "t09"
+    ],
+    "gold_path": [
+      "r09",
+      "p36",
+      "p16",
+      "v07",
+      "t13"
+    ],
+    "gold_relations": [
+      "authored",
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "q28",
+    "text": "李飞飞 2015 年的视觉语义论文引用的 ImageNet 论文发表在哪个会议，该会议关注什么领域？",
+    "level": 4,
+    "start": "r04",
+    "hops": 4,
+    "chain": [
+      "authored",
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "paper",
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 1,
+        "attr": "year",
+        "value": 2015
+      }
+    ],
+    "topic_hint": [
+      "t03",
+      "t08"
+    ],
+    "gold_path": [
+      "r04",
+      "p26",
+      "p03",
+      "v01",
+      "t12"
+    ],
+    "gold_relations": [
+      "authored",
+      "cites",
+      "published_in",
+      "has_field"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q29",
+    "text": "图神经网络综述引用的论文作者中，在 DeepMind 工作的那位所在机构位于哪座城市？",
+    "level": 4,
+    "start": "p27",
+    "hops": 4,
+    "chain": [
+      "cites",
+      "authored^",
+      "affiliated_with",
+      "located_in"
+    ],
+    "answer": "c09",
+    "answer_name": "伦敦",
+    "answer_type": "city",
+    "chain_types": [
+      "paper",
+      "researcher",
+      "institution",
+      "city"
+    ],
+    "constraints": [
+      {
+        "depth": 2,
+        "attr": "institution",
+        "value": "i11"
+      }
+    ],
+    "topic_hint": [
+      "t06",
+      "t05"
+    ],
+    "gold_path": [
+      "p27",
+      "p07",
+      "r23",
+      "i11",
+      "c09"
+    ],
+    "gold_relations": [
+      "cites",
+      "authored^",
+      "affiliated_with",
+      "located_in"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q30",
+    "text": "约书亚·本吉奥的学生中，2015 年发表神经机器翻译论文的那位，该论文发表的会议关注什么领域？",
+    "level": 4,
+    "start": "r01",
+    "hops": 4,
+    "chain": [
+      "advised_by^",
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "answer": "t12",
+    "answer_name": "机器学习",
+    "answer_type": "topic",
+    "chain_types": [
+      "researcher",
+      "paper",
+      "venue",
+      "topic"
+    ],
+    "constraints": [
+      {
+        "depth": 2,
+        "attr": "year",
+        "value": 2015
+      }
+    ],
+    "topic_hint": [
+      "t05",
+      "t17"
+    ],
+    "gold_path": [
+      "r01",
+      "r30",
+      "p25",
+      "v03",
+      "t12"
+    ],
+    "gold_relations": [
+      "advised_by^",
+      "authored",
+      "published_in",
+      "has_field"
+    ],
+    "split": "test"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "aya_cross_accuracy": 0.326,
+  "argmax_cross_accuracy": 0.23,
+  "argmax_mono_accuracy": 0.267,
+  "best_threshold": {
+    "threshold": 0.0,
+    "accuracy": 0.326,
+    "flag_rate": 0.0
+  }
+}

@@ -1,0 +1,5 @@
+Model,Size(bytes),MACs,Top1(%),PosteriorMAE
+Teacher(FP32),112,28,75.55,0.0
+INT8 Quant,28,28,75.55,0.0032
+Pruned BN,112,25,76.0,0.0482
+Student,112,24,75.55,0.0

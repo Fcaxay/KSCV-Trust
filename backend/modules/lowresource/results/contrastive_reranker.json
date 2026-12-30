@@ -1,0 +1,33 @@
+{
+  "method": "diagonal contrastive reranker on bge-m3",
+  "train_queries": 624,
+  "dev": {
+    "baseline": {
+      "recall@1": 0.6444,
+      "recall@5": 0.8296,
+      "recall@10": 0.8815,
+      "mrr@10": 0.724
+    },
+    "selected": {
+      "recall@1": 0.6444,
+      "recall@5": 0.8296,
+      "recall@10": 0.8815,
+      "mrr@10": 0.724
+    }
+  },
+  "test": {
+    "baseline": {
+      "recall@1": 0.7801,
+      "recall@5": 0.922,
+      "recall@10": 0.9504,
+      "mrr@10": 0.8392
+    },
+    "selected": {
+      "recall@1": 0.7801,
+      "recall@5": 0.922,
+      "recall@10": 0.9504,
+      "mrr@10": 0.8392
+    }
+  },
+  "note": "w initialized to 1 (cosine); train InfoNCE with 5 hard negatives; dev selects; test reported once."
+}

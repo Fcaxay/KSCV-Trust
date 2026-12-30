@@ -1,0 +1,10 @@
+{
+  "method": "Baseline (ResNet18 FT)",
+  "backbone": "ResNet18",
+  "n_way": 5,
+  "k_shot": 5,
+  "acc_mean": 75.5756,
+  "acc_ci95": 0.7437,
+  "params_m": 11.2017,
+  "ms_per_episode": 85.6074
+}

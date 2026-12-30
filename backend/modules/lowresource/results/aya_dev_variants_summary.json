@@ -1,0 +1,12 @@
+{
+  "top1_cross": {
+    "n": 135,
+    "accuracy": 0.289,
+    "avg_sec": 0.28
+  },
+  "english_upper": {
+    "n": 135,
+    "accuracy": 0.696,
+    "avg_sec": 0.24
+  }
+}
