@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; background:#fff; }
+  body { width:1600px; height:620px; overflow:hidden; font-family:"Microsoft YaHei","PingFang SC","Segoe UI",Arial,sans-serif; color:#15263d; }
+  .canvas { width:1600px; height:620px; padding:44px 56px 36px; background:
+    radial-gradient(700px 260px at 95% 0%, rgba(37,99,235,.07), transparent 60%),
+    radial-gradient(600px 260px at 0% 100%, rgba(13,148,136,.07), transparent 60%),
+    #fff; }
+  h1 { margin:0 0 6px; font-size:31px; letter-spacing:-.8px; }
+  .sub { color:#64748b; font-size:14px; margin-bottom:30px; }
+  .rail { position:relative; display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+  .rail::before { content:""; position:absolute; left:0; right:0; top:53px; height:3px; background:linear-gradient(90deg,#2563eb,#0d9488,#d97706,#7c3aed); border-radius:2px; opacity:.75; }
+  .stage { position:relative; border:1px solid #dfe9f3; border-radius:16px; background:#fff; padding:16px 18px 18px; box-shadow:0 8px 22px rgba(15,39,66,.05); }
+  .year { font-size:12px; color:#7a8da3; letter-spacing:.3px; margin-bottom:46px; }
+  .dot { position:absolute; left:50%; top:46px; width:18px; height:18px; border-radius:50%; border:3px solid #fff; transform:translateX(-50%); box-shadow:0 0 0 2px rgba(19,35,58,.08); }
+  .stage h2 { margin:8px 0 6px; font-size:20px; letter-spacing:-.3px; }
+  .stage p { margin:0 0 10px; color:#40556d; font-size:13px; line-height:1.55; }
+  .stage small { color:#8394a8; font-size:11px; line-height:1.55; display:block; }
+  .stage.k { border-top:4px solid #2563eb; } .stage.k .dot { background:#2563eb; }
+  .stage.s { border-top:4px solid #0d9488; } .stage.s .dot { background:#0d9488; }
+  .stage.c { border-top:4px solid #d97706; } .stage.c .dot { background:#d97706; }
+  .stage.v { border-top:4px solid #7c3aed; } .stage.v .dot { background:#7c3aed; }
+  .stage.k h2 { color:#1d4ed8; } .stage.s h2 { color:#0f766e; } .stage.c h2 { color:#a45708; } .stage.v h2 { color:#6d28d9; }
+  .bottom { margin-top:28px; padding:13px 20px; border:1px dashed #cddbeb; border-radius:14px; background:#fbfdff; font-size:13px; color:#35506d; }
+  .bottom strong { color:#0f766e; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <h1>从符号推理到检索增强的技术演进</h1>
+  <div class="sub">四个阶段，一条主线：从“可解释的符号”到“可检索、可校验的证据”</div>
+  <div class="rail">
+    <div class="stage k">
+      <div class="year">1980s–2000s</div><span class="dot"></span>
+      <h2>符号推理</h2>
+      <p>产生式规则、知识图谱、贝叶斯网络、D-S 证据理论、模糊推理</p>
+      <small>优势：可解释、可追溯；边界：知识覆盖、不确定性与规模</small>
+    </div>
+    <div class="stage s">
+      <div class="year">2010s</div><span class="dot"></span>
+      <h2>神经推理</h2>
+      <p>小样本学习、度量学习、元学习、特征分布校准、原型自适应</p>
+      <small>优势：从数据中学习、跨类泛化；边界：分布漂移、标签稀缺</small>
+    </div>
+    <div class="stage c">
+      <div class="year">2020s</div><span class="dot"></span>
+      <h2>大模型推理</h2>
+      <p>知识图谱多跳搜索、A*/MCTS、遗传算法、LLM 语义引导、专家规则</p>
+      <small>优势：自然语言理解、路径搜索；边界：幻觉、搜索成本</small>
+    </div>
+    <div class="stage v">
+      <div class="year">2023–</div><span class="dot"></span>
+      <h2>检索增强</h2>
+      <p>稠密检索、对比重排、RAG、自反思、事实一致性、低资源语言</p>
+      <small>优势：外部证据、可更新；边界：检索-生成落差、事实校验</small>
+    </div>
+  </div>
+  <div class="bottom"><strong>本文的 KSCV 框架：</strong>K 知识表示 → S 搜索与推理 → C 表征校准 → V 检索与校验</div>
+</div>
+</body>
+</html>

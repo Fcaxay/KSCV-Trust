@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KSCV-Trust：资源受限场景下可信知识增强推理平台" />
+  <title>KSCV-Trust · 可信知识增强推理平台</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/overview" aria-label="KSCV-Trust 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="brand-text">
+          <strong>KSCV<span>·</span>Trust</strong>
+          <small>可信知识增强推理</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="主导航">
+        <p class="nav-label">工作台</p>
+        <a class="nav-item" href="#/overview" data-route="overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>
+          总览
+        </a>
+        <a class="nav-item" href="#/auto" data-route="auto">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M7 17l1-5h8l1 5M9 12l1-3h4l1 3M8 20h0M16 20h0"/></svg>
+          故障诊断
+        </a>
+        <a class="nav-item" href="#/medical" data-route="medical">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          混合诊断
+        </a>
+        <a class="nav-item" href="#/kg" data-route="kg">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.8 7.4l3.2 8.3M16.2 8.5l-2.4 7.4M8 6.4l7.8.4"/></svg>
+          图谱问答
+        </a>
+        <a class="nav-item" href="#/fewshot" data-route="fewshot">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V7M5 17h14M8 14l3-3 3 2 5-6"/></svg>
+          小样本校准
+        </a>
+        <a class="nav-item" href="#/rag" data-route="rag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h6v14H5zM13 5h6v14h-6zM8 8h0M16 8h0M8 11h0M16 11h0"/></svg>
+          低资源 RAG
+        </a>
+        <p class="nav-label nav-label-second">系统</p>
+        <a class="nav-item" href="#/about" data-route="about">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v6M12 7.5v.5"/></svg>
+          关于系统
+        </a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="running-pill"><i></i> 本地服务运行中</div>
+        <p>Python 标准库后端<br/>HTML / CSS / JavaScript 前端</p>
+        <span>v1.0 · 2026 秋《人工智能》</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <p class="eyebrow">KSCV-Trust / 可信知识增强推理平台</p>
+          <h1 id="pageTitle">系统总览</h1>
+          <p id="pageSubtitle" class="topbar-subtitle">五个前期实验，一个可解释、可校验、可演示的推理闭环。</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="status-chip"><i></i> 服务在线</span>
+          <a class="ghost-button" id="githubTop" href="#/about">GitHub 仓库</a>
+        </div>
+      </header>
+
+      <div id="view" class="view" aria-live="polite">
+        <div class="loading-card">
+          <div class="spinner"></div>
+          <p>正在加载工作台...</p>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>KSCV-Trust · 资源受限场景下可信知识增强推理系统</span>
+        <span>吴浩骏 · 202425310717</span>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/static/js/app.js" defer></script>
+</body>
+</html>
